@@ -157,8 +157,8 @@ ALLOWED_GATE_KEYS = (
 )
 
 
-def _call_doctor(args):
-    return _ok(lceda_doctor())
+def _call_doctor(args, exe=None):
+    return _ok(lceda_doctor(exe=exe))
 
 
 def _call_snapshot(args, exe=None):
@@ -260,7 +260,7 @@ def call_tool(name, args, *, exe=None):
     """Dispatch a tool call.  Raises KeyError for unknown tool, others on failure."""
     args = args or {}
     if name == "revguard_doctor":
-        return _call_doctor(args)
+        return _call_doctor(args, exe=exe)
     if name == "revguard_snapshot":
         return _call_snapshot(args, exe=exe)
     if name == "revguard_init_contract":
@@ -317,11 +317,18 @@ def _handle(message, exe=None):
         return _result(mid, {"tools": TOOLS})
     if method == "tools/call":
         name = params.get("name")
-        try:
-            out = call_tool(name, params.get("arguments") or {}, exe=exe)
-            return _result(mid, out)
-        except KeyError:
+        args = params.get("arguments") or {}
+        spec = next((t for t in TOOLS if t["name"] == name), None)
+        if spec is None:
             return _error(mid, -32602, f"未知工具: {name}")
+        if not isinstance(args, dict):
+            return _error(mid, -32602, "arguments 必须是对象")
+        missing = [k for k in spec["inputSchema"].get("required", []) if k not in args]
+        if missing:
+            return _error(mid, -32602, f"缺少必填参数: {', '.join(missing)}")
+        try:
+            out = call_tool(name, args, exe=exe)
+            return _result(mid, out)
         except (LcedaError, FileNotFoundError, ValueError, KeyError, TypeError) as exc:
             return _result(mid, _err(str(exc)))
         except Exception as exc:  # keep the server alive on unexpected failures

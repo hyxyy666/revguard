@@ -143,6 +143,25 @@ class ToolCallTests(unittest.TestCase):
         self.assertIn("error", responses[0])
         self.assertEqual(responses[0]["error"]["code"], -32602)
 
+    def test_missing_required_argument_is_protocol_error(self):
+        responses = run_mcp([rpc(6, "tools/call", {"name": "revguard_check", "arguments": {}})])
+        self.assertIn("error", responses[0])
+        self.assertEqual(responses[0]["error"]["code"], -32602)
+        self.assertIn("缺少必填参数", responses[0]["error"]["message"])
+        self.assertIn("baseline", responses[0]["error"]["message"])
+
+    def test_doctor_tool_forwards_exe(self):
+        from unittest import mock
+
+        with mock.patch("revguard.mcp.lceda_doctor", return_value={"ok": True, "sessions": []}) as fake:
+            responses = run_mcp(
+                [rpc(7, "tools/call", {"name": "revguard_doctor", "arguments": {}})],
+                exe="X:/lceda-pro.exe",
+            )
+            fake.assert_called_once_with(exe="X:/lceda-pro.exe")
+        payload = json.loads(responses[0]["result"]["content"][0]["text"])
+        self.assertTrue(payload["ok"])
+
     def test_missing_file_is_tool_error(self):
         responses = run_mcp([rpc(5, "tools/call", {"name": "revguard_check", "arguments": {
             "baseline": "does-not-exist.json", "candidate": "does-not-exist.json",

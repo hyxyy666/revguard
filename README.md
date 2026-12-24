@@ -221,7 +221,7 @@ python -m revguard diff --baseline baseline.json --candidate candidate.json
 ## 8. 测试与复验
 
 ```powershell
-# 离线单元测试（无需 EDA）：75 项，其中真实 EDA 测试默认跳过
+# 离线单元测试（无需 EDA）：77 项，通过 76、真实 EDA 测试 1 项默认跳过
 $env:PYTHONIOENCODING = 'utf-8'
 python -X utf8 -m unittest discover -s tests
 
