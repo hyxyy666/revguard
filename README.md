@@ -235,6 +235,20 @@ python -X utf8 -m unittest tests.test_e2e_eda -v
 
 目标验收表（逐条立项目标 / 证据 / 当前状态 / 复验方式）见 [docs/验收表.md](docs/验收表.md)。
 
+### 演示视频
+
+仓库自带演示成片 [docs/revguard-demo.mp4](docs/revguard-demo.mp4)（96 秒，1920×1080，30fps，H.264 + AAC，中文合成语音旁白 + 屏幕字幕），17 个分镜全部取自本仓库真实命令输出（六个离线演示案例 + 单元测试），离线可复现。成片由 `scripts/make_video.py` 生成：画面中的终端命令每次都会在仓库根目录实际执行，旁白用 edge-tts 合成（首次需联网，之后走缓存）。
+
+重新生成（需要 Python ≥ 3.10；视频依赖只装在独立 venv，不影响 revguard 的零依赖）：
+
+```powershell
+python -m venv .venv-video
+.venv-video\Scripts\pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r scripts\requirements-video.txt
+.venv-video\Scripts\python scripts\make_video.py
+```
+
+真人录制版分镜与口播稿（可选）见 [docs/演示视频脚本.md](docs/演示视频脚本.md)。
+
 ## 9. 目录结构
 
 ```text
@@ -253,7 +267,9 @@ revguard/
 │  ├─ project/quickstart.eprj2      # 嘉立创EDA 快速入门示例工程
 │  └─ demo/                         # 预采集快照、合同、判定结果与报告
 ├─ scripts/build_demo.py     # 一键重建演示结果
-├─ docs/                     # 合同参考、目标验收表、演示视频脚本
+├─ scripts/make_video.py     # 生成演示视频（真实命令输出 + 字幕 + 中文合成旁白）
+├─ scripts/requirements-video.txt  # 仅生成视频用到的第三方库
+├─ docs/                     # 合同参考、目标验收表、演示视频脚本与成片 revguard-demo.mp4
 └─ skills/revguard/SKILL.md  # Agent Skill
 ```
 

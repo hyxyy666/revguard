@@ -1,0 +1,4 @@
+# 仅生成演示视频时需要（revguard 本身零第三方依赖）
+pillow>=10
+imageio-ffmpeg>=0.5
+edge-tts>=6.1
