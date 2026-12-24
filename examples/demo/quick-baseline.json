@@ -1,0 +1,1817 @@
+{
+ "schema": "revguard.snapshot/1",
+ "createdAt": "2026-12-25T00:17:39+08:00",
+ "tool": {
+  "name": "revguard",
+  "version": "0.1.0"
+ },
+ "project": {
+  "name": "quickstart",
+  "uuid": "e5e7dbd49653f939d4115e5526a9bc666cd27438eb477656a49c7a395cb4ab87"
+ },
+ "warnings": [],
+ "schematic": {
+  "pageCount": 1,
+  "canvasComponentCount": 58,
+  "components": {
+   "DC1": {
+    "designator": "DC1",
+    "deviceName": "DC005-T20",
+    "footprintName": "DC-IN-TH_DC005-T20",
+    "supplierPart": "C111567",
+    "manufacturerPart": "DC005-T20",
+    "manufacturer": "SOFNG(硕方)",
+    "uniqueId": "gge1",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VCC_IN"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "GND"
+     },
+     {
+      "number": "3",
+      "name": "3",
+      "net": "GND"
+     }
+    ]
+   },
+   "D1": {
+    "designator": "D1",
+    "deviceName": "1N4148TR",
+    "footprintName": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+    "supplierPart": "C84410",
+    "manufacturerPart": "1N4148TR",
+    "manufacturer": "onsemi(安森美)",
+    "uniqueId": "gge2",
+    "pins": [
+     {
+      "number": "1",
+      "name": "C",
+      "net": "VCC"
+     },
+     {
+      "number": "2",
+      "name": "A",
+      "net": "VCC_IN"
+     }
+    ]
+   },
+   "U1": {
+    "designator": "U1",
+    "deviceName": "DB301V-5.0-2P-BU-P",
+    "footprintName": "CONN-TH_2P-P5.00_DB301V-5.0-2P-BU-P",
+    "supplierPart": "C430621",
+    "manufacturerPart": "DB301V-5.0-2P-BU-P",
+    "manufacturer": "DIBO(地博电气)",
+    "uniqueId": "gge3",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "VCC_IN"
+     }
+    ]
+   },
+   "R1": {
+    "designator": "R1",
+    "deviceName": "MFR-25JT-52-1K",
+    "footprintName": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+    "supplierPart": "C176465",
+    "manufacturerPart": "MFR-25JT-52-1K",
+    "manufacturer": "YAGEO(国巨)",
+    "uniqueId": "gge4",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VCC_IN"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N6954"
+     }
+    ]
+   },
+   "R2": {
+    "designator": "R2",
+    "deviceName": "MFR0W4F2002A50",
+    "footprintName": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+    "supplierPart": "C58594",
+    "manufacturerPart": "MFR0W4F2002A50",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "uniqueId": "gge5",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N13796"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N13327"
+     }
+    ]
+   },
+   "R3": {
+    "designator": "R3",
+    "deviceName": "MFR0W4F1003A50",
+    "footprintName": "RES-TH_BD2.5-L6.5-P10.50-D0.6",
+    "supplierPart": "C58597",
+    "manufacturerPart": "MFR0W4F1003A50",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "uniqueId": "gge6",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N13796"
+     }
+    ]
+   },
+   "R6": {
+    "designator": "R6",
+    "deviceName": "MFR-25FTE52-47K",
+    "footprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+    "supplierPart": "C173021",
+    "manufacturerPart": "MFR-25FTE52-47K",
+    "manufacturer": "YAGEO(国巨)",
+    "uniqueId": "gge7",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N15740"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "R7": {
+    "designator": "R7",
+    "deviceName": "MF1/4W ±1% 16K STB5",
+    "footprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+    "supplierPart": "C337151",
+    "manufacturerPart": "MF1/4W ±1% 16K STB5",
+    "manufacturer": "VO(翔胜)",
+    "uniqueId": "gge8",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N15445"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N15475"
+     }
+    ]
+   },
+   "R8": {
+    "designator": "R8",
+    "deviceName": "3296W-1-103",
+    "footprintName": "RES-ADJ-TH_3296W",
+    "supplierPart": "C330432",
+    "manufacturerPart": "3296W-1-103",
+    "manufacturer": "BOCHEN(博晨)",
+    "uniqueId": "gge9",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N10436"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N10436"
+     },
+     {
+      "number": "3",
+      "name": "3",
+      "net": "VCC"
+     }
+    ]
+   },
+   "R10": {
+    "designator": "R10",
+    "deviceName": "3296W-1-101LF",
+    "footprintName": "RES-ADJ-TH_3296W",
+    "supplierPart": "C83688",
+    "manufacturerPart": "3296W-1-101LF",
+    "manufacturer": "BOURNS",
+    "uniqueId": "gge10",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N14821"
+     },
+     {
+      "number": "3",
+      "name": "3",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "LED1": {
+    "designator": "LED1",
+    "deviceName": "204-10SDRD/S530-A3-L",
+    "footprintName": "LED-TH_BD3.8-P2.54-FD",
+    "supplierPart": "C84774",
+    "manufacturerPart": "204-10SDRD/S530-A3-L",
+    "manufacturer": "EVERLIGHT(台湾亿光)",
+    "uniqueId": "gge11",
+    "pins": [
+     {
+      "number": "1",
+      "name": "A",
+      "net": "$1N6954"
+     },
+     {
+      "number": "2",
+      "name": "C",
+      "net": "GND"
+     }
+    ]
+   },
+   "P2": {
+    "designator": "P2",
+    "deviceName": "2.54-1*2P母",
+    "footprintName": "HDR-TH_2P-P2.54-V-F",
+    "supplierPart": "C49661",
+    "manufacturerPart": "2.54-1*2P母",
+    "manufacturer": "BOOMELE(博穆精密)",
+    "uniqueId": "gge12",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "P1": {
+    "designator": "P1",
+    "deviceName": "2.54-1*2P母",
+    "footprintName": "HDR-TH_2P-P2.54-V-F",
+    "supplierPart": "C49661",
+    "manufacturerPart": "2.54-1*2P母",
+    "manufacturer": "BOOMELE(博穆精密)",
+    "uniqueId": "gge13",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VCC_IN"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "VCC_IN"
+     }
+    ]
+   },
+   "P5": {
+    "designator": "P5",
+    "deviceName": "2.54-1*2P母",
+    "footprintName": "HDR-TH_2P-P2.54-V-F",
+    "supplierPart": "C49661",
+    "manufacturerPart": "2.54-1*2P母",
+    "manufacturer": "BOOMELE(博穆精密)",
+    "uniqueId": "gge14",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "P3": {
+    "designator": "P3",
+    "deviceName": "2.54-1*2P母",
+    "footprintName": "HDR-TH_2P-P2.54-V-F",
+    "supplierPart": "C49661",
+    "manufacturerPart": "2.54-1*2P母",
+    "manufacturer": "BOOMELE(博穆精密)",
+    "uniqueId": "gge15",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VO1"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "VO1"
+     }
+    ]
+   },
+   "P6": {
+    "designator": "P6",
+    "deviceName": "2.54-1*2P母",
+    "footprintName": "HDR-TH_2P-P2.54-V-F",
+    "supplierPart": "C49661",
+    "manufacturerPart": "2.54-1*2P母",
+    "manufacturer": "BOOMELE(博穆精密)",
+    "uniqueId": "gge16",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "P4": {
+    "designator": "P4",
+    "deviceName": "2.54-1*2P母",
+    "footprintName": "HDR-TH_2P-P2.54-V-F",
+    "supplierPart": "C49661",
+    "manufacturerPart": "2.54-1*2P母",
+    "manufacturer": "BOOMELE(博穆精密)",
+    "uniqueId": "gge17",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VO2"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "VO2"
+     }
+    ]
+   },
+   "C1": {
+    "designator": "C1",
+    "deviceName": "CD1H473KC9BER1E000",
+    "footprintName": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "supplierPart": "C263197",
+    "manufacturerPart": "CD1H473KC9BER1E000",
+    "manufacturer": "Dersonic(德尔创)",
+    "uniqueId": "gge18",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N22192"
+     }
+    ]
+   },
+   "C2": {
+    "designator": "C2",
+    "deviceName": "CT4-0805B103K500F1",
+    "footprintName": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "supplierPart": "C169112",
+    "manufacturerPart": "CT4-0805B103K500F1",
+    "manufacturer": "FH(风华)",
+    "uniqueId": "gge19",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N9962"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "C4": {
+    "designator": "C4",
+    "deviceName": "DCS104M26Y5UF6FJ5A0",
+    "footprintName": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "supplierPart": "C2896063",
+    "manufacturerPart": "DCS104M26Y5UF6FJ5A0",
+    "manufacturer": "SHM(南方宏明)",
+    "uniqueId": "gge20",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "VO1"
+     }
+    ]
+   },
+   "C5": {
+    "designator": "C5",
+    "deviceName": "RF063M101LO8*16TA-1A1E",
+    "footprintName": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+    "supplierPart": "C516329",
+    "manufacturerPart": "RF063M101LO8*16TA-1A1E",
+    "manufacturer": "BERYL(绿宝石)",
+    "uniqueId": "gge21",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VCC"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "D3": {
+    "designator": "D3",
+    "deviceName": "1N4148TR",
+    "footprintName": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+    "supplierPart": "C84410",
+    "manufacturerPart": "1N4148TR",
+    "manufacturer": "onsemi(安森美)",
+    "uniqueId": "gge22",
+    "pins": [
+     {
+      "number": "1",
+      "name": "C",
+      "net": "$1N22192"
+     },
+     {
+      "number": "2",
+      "name": "A",
+      "net": "$1N10436"
+     }
+    ]
+   },
+   "R5": {
+    "designator": "R5",
+    "deviceName": "3296W-1-103",
+    "footprintName": "RES-ADJ-TH_3296W",
+    "supplierPart": "C330432",
+    "manufacturerPart": "3296W-1-103",
+    "manufacturer": "BOCHEN(博晨)",
+    "uniqueId": "gge23",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N10660"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N10660"
+     },
+     {
+      "number": "3",
+      "name": "3",
+      "net": "$1N10436"
+     }
+    ]
+   },
+   "D2": {
+    "designator": "D2",
+    "deviceName": "1N4148TR",
+    "footprintName": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+    "supplierPart": "C84410",
+    "manufacturerPart": "1N4148TR",
+    "manufacturer": "onsemi(安森美)",
+    "uniqueId": "gge24",
+    "pins": [
+     {
+      "number": "1",
+      "name": "C",
+      "net": "$1N10660"
+     },
+     {
+      "number": "2",
+      "name": "A",
+      "net": "$1N22192"
+     }
+    ]
+   },
+   "C6": {
+    "designator": "C6",
+    "deviceName": "LW100M2501017PV4",
+    "footprintName": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+    "supplierPart": "C2847239",
+    "manufacturerPart": "LW100M2501017PV4",
+    "manufacturer": "UNITED(怡德)",
+    "uniqueId": "gge25",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VO1"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N13327"
+     }
+    ]
+   },
+   "U3": {
+    "designator": "U3",
+    "deviceName": "TL072CP",
+    "footprintName": "DIP-8_L9.6-W6.4-P2.54-LS7.6-BL-1_1",
+    "supplierPart": "C7236",
+    "manufacturerPart": "TL072CP",
+    "manufacturer": "TI(德州仪器)",
+    "uniqueId": "gge33",
+    "pins": [
+     {
+      "number": "1",
+      "name": "OUT1",
+      "net": "$1N15445"
+     },
+     {
+      "number": "2",
+      "name": "IN1-",
+      "net": "$1N15475"
+     },
+     {
+      "number": "3",
+      "name": "IN1+",
+      "net": "$1N15740"
+     },
+     {
+      "number": "4",
+      "name": "VCC-",
+      "net": "GND"
+     },
+     {
+      "number": "5",
+      "name": "IN2+",
+      "net": ""
+     },
+     {
+      "number": "6",
+      "name": "IN2-",
+      "net": ""
+     },
+     {
+      "number": "7",
+      "name": "OUT2",
+      "net": ""
+     },
+     {
+      "number": "8",
+      "name": "VCC+",
+      "net": "VCC"
+     }
+    ]
+   },
+   "R11": {
+    "designator": "R11",
+    "deviceName": "MF1/4W-8.2KΩ±1%T52_1",
+    "footprintName": "RES-TH_BD2.3-L6.5-P10.50-D0.5",
+    "supplierPart": "C714014",
+    "manufacturerPart": "MF1/4W-8.2KΩ±1%T52",
+    "manufacturer": "华星机电",
+    "uniqueId": "gge26",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N13796"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "C3": {
+    "designator": "C3",
+    "deviceName": "DCS104M26Y5UF6FJ5A0",
+    "footprintName": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "supplierPart": "C2896063",
+    "manufacturerPart": "DCS104M26Y5UF6FJ5A0",
+    "manufacturer": "SHM(南方宏明)",
+    "uniqueId": "gge27",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N15475"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "C7": {
+    "designator": "C7",
+    "deviceName": "DCS104M26Y5UF6FJ5A0",
+    "footprintName": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "supplierPart": "C2896063",
+    "manufacturerPart": "DCS104M26Y5UF6FJ5A0",
+    "manufacturer": "SHM(南方宏明)",
+    "uniqueId": "gge28",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N15445"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "R4": {
+    "designator": "R4",
+    "deviceName": "MFR-25FTE52-47K",
+    "footprintName": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+    "supplierPart": "C173021",
+    "manufacturerPart": "MFR-25FTE52-47K",
+    "manufacturer": "YAGEO(国巨)",
+    "uniqueId": "gge29",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "VCC"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "$1N15740"
+     }
+    ]
+   },
+   "C8": {
+    "designator": "C8",
+    "deviceName": "LW100M2501017PV4",
+    "footprintName": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+    "supplierPart": "C2847239",
+    "manufacturerPart": "LW100M2501017PV4",
+    "manufacturer": "UNITED(怡德)",
+    "uniqueId": "gge30",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "$1N15445"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "VO2"
+     }
+    ]
+   },
+   "R9": {
+    "designator": "R9",
+    "deviceName": "MFR-25JT-52-1K",
+    "footprintName": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+    "supplierPart": "C176465",
+    "manufacturerPart": "MFR-25JT-52-1K",
+    "manufacturer": "YAGEO(国巨)",
+    "uniqueId": "gge31",
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "net": "VO2"
+     }
+    ]
+   },
+   "U4": {
+    "designator": "U4",
+    "deviceName": "NE555DR",
+    "footprintName": "PDIP-8_L9.5-W6.4-P2.54-LS7.6-BL",
+    "supplierPart": "C7593",
+    "manufacturerPart": "NE555DR",
+    "manufacturer": "TI(德州仪器)",
+    "uniqueId": "gge32",
+    "pins": [
+     {
+      "number": "1",
+      "name": "GND",
+      "net": "GND"
+     },
+     {
+      "number": "2",
+      "name": "TRIG",
+      "net": "$1N22192"
+     },
+     {
+      "number": "3",
+      "name": "OUT",
+      "net": "VO1"
+     },
+     {
+      "number": "4",
+      "name": "RST",
+      "net": "VCC"
+     },
+     {
+      "number": "5",
+      "name": "CONT",
+      "net": "$1N9962"
+     },
+     {
+      "number": "6",
+      "name": "THRES",
+      "net": "$1N22192"
+     },
+     {
+      "number": "7",
+      "name": "DISCH",
+      "net": "$1N10436"
+     },
+     {
+      "number": "8",
+      "name": "VCC",
+      "net": "VCC"
+     }
+    ]
+   }
+  },
+  "nets": {
+   "$1N10436": [
+    "D3.2",
+    "R5.3",
+    "R8.1",
+    "R8.2",
+    "U4.7"
+   ],
+   "$1N10660": [
+    "D2.1",
+    "R5.1",
+    "R5.2"
+   ],
+   "$1N13327": [
+    "C6.2",
+    "R2.2"
+   ],
+   "$1N13796": [
+    "R11.1",
+    "R2.1",
+    "R3.2"
+   ],
+   "$1N14821": [
+    "C3.2",
+    "C7.2",
+    "R10.2",
+    "R10.3",
+    "R11.2"
+   ],
+   "$1N15445": [
+    "C7.1",
+    "C8.1",
+    "R7.1",
+    "U3.1"
+   ],
+   "$1N15475": [
+    "C3.1",
+    "R7.2",
+    "U3.2"
+   ],
+   "$1N15740": [
+    "R4.2",
+    "R6.1",
+    "U3.3"
+   ],
+   "$1N22192": [
+    "C1.2",
+    "D2.2",
+    "D3.1",
+    "U4.2",
+    "U4.6"
+   ],
+   "$1N6954": [
+    "LED1.1",
+    "R1.2"
+   ],
+   "$1N9962": [
+    "C2.1",
+    "U4.5"
+   ],
+   "GND": [
+    "C1.1",
+    "C2.2",
+    "C4.1",
+    "C5.2",
+    "DC1.2",
+    "DC1.3",
+    "LED1.2",
+    "P2.1",
+    "P2.2",
+    "P5.1",
+    "P5.2",
+    "P6.1",
+    "P6.2",
+    "R10.1",
+    "R3.1",
+    "R6.2",
+    "R9.1",
+    "U1.1",
+    "U3.4",
+    "U4.1"
+   ],
+   "VCC": [
+    "C5.1",
+    "D1.1",
+    "R4.1",
+    "R8.3",
+    "U3.8",
+    "U4.4",
+    "U4.8"
+   ],
+   "VCC_IN": [
+    "D1.2",
+    "DC1.1",
+    "P1.1",
+    "P1.2",
+    "R1.1",
+    "U1.2"
+   ],
+   "VO1": [
+    "C4.2",
+    "C6.1",
+    "P3.1",
+    "P3.2",
+    "U4.3"
+   ],
+   "VO2": [
+    "C8.2",
+    "P4.1",
+    "P4.2",
+    "R9.2"
+   ]
+  },
+  "drc": {
+   "broken": false,
+   "total": 1,
+   "errors": 0,
+   "warnings": 1,
+   "violations": [
+    {
+     "type": "warn",
+     "rule": "ATTRMATCHCODE",
+     "objects": [
+      "C1($1I8053)",
+      "C2($1I8169)",
+      "C5($1I8531)",
+      "C6($1I12918)",
+      "C8($1I17050)",
+      "LED1($1I5968)",
+      "R1($1I4807)",
+      "R10($1I5839)",
+      "R2($1I4916)",
+      "R3($1I5028)",
+      "R4($1I15928)",
+      "R5($1I10302)",
+      "R6($1I5370)",
+      "R7($1I5483)",
+      "R8($1I5598)",
+      "R9($1I17465)",
+      "U1($1I4682)",
+      "U3($1I14117)",
+      "U4($1I21567)"
+     ]
+    }
+   ]
+  }
+ },
+ "pcb": {
+  "pcbCount": 1,
+  "components": {
+   "DC1": {
+    "designator": "DC1",
+    "device": "DC005-T20",
+    "footprint": "DC-IN-TH_DC005-T20",
+    "x": 466.1575,
+    "y": -1950.7677,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VCC_IN"
+     },
+     {
+      "padNumber": "2",
+      "net": "GND"
+     },
+     {
+      "padNumber": "3",
+      "net": "GND"
+     }
+    ]
+   },
+   "D1": {
+    "designator": "D1",
+    "device": "1N4148TR",
+    "footprint": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+    "x": 540.1575,
+    "y": -596.8677,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "2",
+      "net": "VCC_IN"
+     },
+     {
+      "padNumber": "1",
+      "net": "VCC"
+     }
+    ]
+   },
+   "U1": {
+    "designator": "U1",
+    "device": "DB301V-5.0-2P-BU-P",
+    "footprint": "CONN-TH_2P-P5.00_DB301V-5.0-2P-BU-P",
+    "x": 240.1575,
+    "y": -856.6677,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "VCC_IN"
+     }
+    ]
+   },
+   "R1": {
+    "designator": "R1",
+    "device": "MFR-25JT-52-1K",
+    "footprint": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+    "x": 540.1575,
+    "y": -1251.5677,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VCC_IN"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N6954"
+     }
+    ]
+   },
+   "R2": {
+    "designator": "R2",
+    "device": "MFR0W4F2002A50",
+    "footprint": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+    "x": 1830.7087,
+    "y": -1190.952,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N13796"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N13327"
+     }
+    ]
+   },
+   "R3": {
+    "designator": "R3",
+    "device": "MFR0W4F1003A50",
+    "footprint": "RES-TH_BD2.5-L6.5-P10.50-D0.6",
+    "x": 1830.7087,
+    "y": -1761.8182,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N13796"
+     }
+    ]
+   },
+   "R6": {
+    "designator": "R6",
+    "device": "MFR-25FTE52-47K",
+    "footprint": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+    "x": 2746.0631000000003,
+    "y": -931.1465,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N15740"
+     },
+     {
+      "padNumber": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "R7": {
+    "designator": "R7",
+    "device": "MF1/4W ±1% 16K STB5",
+    "footprint": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+    "x": 1988.189,
+    "y": -1194.8378,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N15445"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N15475"
+     }
+    ]
+   },
+   "R8": {
+    "designator": "R8",
+    "device": "3296W-1-103",
+    "footprint": "RES-ADJ-TH_3296W",
+    "x": 915.3544,
+    "y": -894.0945,
+    "rotation": 180,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "2",
+      "net": "$1N10436"
+     },
+     {
+      "padNumber": "1",
+      "net": "$1N10436"
+     },
+     {
+      "padNumber": "3",
+      "net": "VCC"
+     }
+    ]
+   },
+   "R10": {
+    "designator": "R10",
+    "device": "3296W-1-101LF",
+    "footprint": "RES-ADJ-TH_3296W",
+    "x": 2275.1969,
+    "y": -1968.504,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "2",
+      "net": "$1N14821"
+     },
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "3",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "LED1": {
+    "designator": "LED1",
+    "device": "204-10SDRD/S530-A3-L",
+    "footprint": "LED-TH_BD3.8-P2.54-FD",
+    "x": 240.1575,
+    "y": -1458.2677,
+    "rotation": 180,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "2",
+      "net": "GND"
+     },
+     {
+      "padNumber": "1",
+      "net": "$1N6954"
+     }
+    ]
+   },
+   "P2": {
+    "designator": "P2",
+    "device": "2.54-1*2P母",
+    "footprint": "HDR-TH_2P-P2.54-V-F",
+    "x": 190.1575,
+    "y": -1258.2677,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "P1": {
+    "designator": "P1",
+    "device": "2.54-1*2P母",
+    "footprint": "HDR-TH_2P-P2.54-V-F",
+    "x": 190.1575,
+    "y": -458.2677,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VCC_IN"
+     },
+     {
+      "padNumber": "2",
+      "net": "VCC_IN"
+     }
+    ]
+   },
+   "P5": {
+    "designator": "P5",
+    "device": "2.54-1*2P母",
+    "footprint": "HDR-TH_2P-P2.54-V-F",
+    "x": 3022.441,
+    "y": -1122.0473,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "P3": {
+    "designator": "P3",
+    "device": "2.54-1*2P母",
+    "footprint": "HDR-TH_2P-P2.54-V-F",
+    "x": 3022.441,
+    "y": -659.4488,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VO1"
+     },
+     {
+      "padNumber": "2",
+      "net": "VO1"
+     }
+    ]
+   },
+   "P6": {
+    "designator": "P6",
+    "device": "2.54-1*2P母",
+    "footprint": "HDR-TH_2P-P2.54-V-F",
+    "x": 3020.8662,
+    "y": -1850.3937999999998,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "P4": {
+    "designator": "P4",
+    "device": "2.54-1*2P母",
+    "footprint": "HDR-TH_2P-P2.54-V-F",
+    "x": 3020.8662,
+    "y": -1515.7481000000002,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VO2"
+     },
+     {
+      "padNumber": "2",
+      "net": "VO2"
+     }
+    ]
+   },
+   "C4": {
+    "designator": "C4",
+    "device": "DCS104M26Y5UF6FJ5A0",
+    "footprint": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "x": 1299.2378000000003,
+    "y": -659.4488,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "VO1"
+     }
+    ]
+   },
+   "D3": {
+    "designator": "D3",
+    "device": "1N4148TR",
+    "footprint": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+    "x": 1122.0473,
+    "y": -1155.4945,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "2",
+      "net": "$1N10436"
+     },
+     {
+      "padNumber": "1",
+      "net": "$1N22192"
+     }
+    ]
+   },
+   "R5": {
+    "designator": "R5",
+    "device": "3296W-1-103",
+    "footprint": "RES-ADJ-TH_3296W",
+    "x": 915.3544,
+    "y": -1770.0788,
+    "rotation": 180,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "2",
+      "net": "$1N10660"
+     },
+     {
+      "padNumber": "1",
+      "net": "$1N23204"
+     },
+     {
+      "padNumber": "3",
+      "net": "$1N10436"
+     }
+    ]
+   },
+   "D2": {
+    "designator": "D2",
+    "device": "1N4148TR",
+    "footprint": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+    "x": 1122.0473,
+    "y": -1716.5182,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "2",
+      "net": "$1N22192"
+     },
+     {
+      "padNumber": "1",
+      "net": "$1N23204"
+     }
+    ]
+   },
+   "R11": {
+    "designator": "R11",
+    "device": "MF1/4W-8.2KΩ±1%T52_1",
+    "footprint": "RES-TH_BD2.3-L6.5-P10.50-D0.5",
+    "x": 1988.189,
+    "y": -1761.8182,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N13796"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "C3": {
+    "designator": "C3",
+    "device": "DCS104M26Y5UF6FJ5A0",
+    "footprint": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "x": 2322.8347,
+    "y": -1496.0378,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N15475"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "C7": {
+    "designator": "C7",
+    "device": "DCS104M26Y5UF6FJ5A0",
+    "footprint": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "x": 2175.1969,
+    "y": -1496.0378,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N15445"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N14821"
+     }
+    ]
+   },
+   "R4": {
+    "designator": "R4",
+    "device": "MFR-25FTE52-47K",
+    "footprint": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+    "x": 2627.9528,
+    "y": -931.1465,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VCC"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N15740"
+     }
+    ]
+   },
+   "R9": {
+    "designator": "R9",
+    "device": "MFR-25JT-52-1K",
+    "footprint": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+    "x": 2706.693,
+    "y": -1722.4481,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "VO2"
+     }
+    ]
+   },
+   "U3": {
+    "designator": "U3",
+    "device": "TL072CP",
+    "footprint": "DIP-8_L9.6-W6.4-P2.54-LS7.6-BL-1_1",
+    "x": 2325.1969,
+    "y": -947.2441000000001,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N15445"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N15475"
+     },
+     {
+      "padNumber": "3",
+      "net": "$1N15740"
+     },
+     {
+      "padNumber": "4",
+      "net": "GND"
+     },
+     {
+      "padNumber": "8",
+      "net": "VCC"
+     },
+     {
+      "padNumber": "7",
+      "net": ""
+     },
+     {
+      "padNumber": "6",
+      "net": ""
+     },
+     {
+      "padNumber": "5",
+      "net": ""
+     }
+    ]
+   },
+   "C1": {
+    "designator": "C1",
+    "device": "CD1H473KC9BER1E000",
+    "footprint": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "x": 1476.378,
+    "y": -1397.6126,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N22192"
+     }
+    ]
+   },
+   "C2": {
+    "designator": "C2",
+    "device": "CT4-0805B103K500F1",
+    "footprint": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+    "x": 1299.2126000000003,
+    "y": -1387.7701,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N9962"
+     },
+     {
+      "padNumber": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "C5": {
+    "designator": "C5",
+    "device": "RF063M101LO8*16TA-1A1E",
+    "footprint": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+    "x": 915.3544,
+    "y": -393.6709000000001,
+    "rotation": 90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VCC"
+     },
+     {
+      "padNumber": "2",
+      "net": "GND"
+     }
+    ]
+   },
+   "C6": {
+    "designator": "C6",
+    "device": "LW100M2501017PV4",
+    "footprint": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+    "x": 1830.7087,
+    "y": -698.789,
+    "rotation": -90,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "VO1"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N13327"
+     }
+    ]
+   },
+   "C8": {
+    "designator": "C8",
+    "device": "LW100M2501017PV4",
+    "footprint": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+    "x": 2529.5576,
+    "y": -1515.7481000000002,
+    "rotation": 0,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "1",
+      "net": "$1N15445"
+     },
+     {
+      "padNumber": "2",
+      "net": "VO2"
+     }
+    ]
+   },
+   "U4": {
+    "designator": "U4",
+    "device": "NE555DR",
+    "footprint": "PDIP-8_L9.5-W6.4-P2.54-LS7.6-BL",
+    "x": 1449.2126000000003,
+    "y": -947.2441000000001,
+    "rotation": 180,
+    "layer": 1,
+    "addIntoBom": true,
+    "pads": [
+     {
+      "padNumber": "8",
+      "net": "VCC"
+     },
+     {
+      "padNumber": "7",
+      "net": "$1N10436"
+     },
+     {
+      "padNumber": "5",
+      "net": "$1N9962"
+     },
+     {
+      "padNumber": "4",
+      "net": "VCC"
+     },
+     {
+      "padNumber": "3",
+      "net": "VO1"
+     },
+     {
+      "padNumber": "2",
+      "net": "$1N22192"
+     },
+     {
+      "padNumber": "1",
+      "net": "GND"
+     },
+     {
+      "padNumber": "6",
+      "net": "$1N22192"
+     }
+    ]
+   }
+  },
+  "nets": {
+   "$1N10436": [
+    "D3.2",
+    "R5.3",
+    "R8.1",
+    "R8.2",
+    "U4.7"
+   ],
+   "$1N10660": [
+    "R5.2"
+   ],
+   "$1N13327": [
+    "C6.2",
+    "R2.2"
+   ],
+   "$1N13796": [
+    "R11.1",
+    "R2.1",
+    "R3.2"
+   ],
+   "$1N14821": [
+    "C3.2",
+    "C7.2",
+    "R10.2",
+    "R10.3",
+    "R11.2"
+   ],
+   "$1N15445": [
+    "C7.1",
+    "C8.1",
+    "R7.1",
+    "U3.1"
+   ],
+   "$1N15475": [
+    "C3.1",
+    "R7.2",
+    "U3.2"
+   ],
+   "$1N15740": [
+    "R4.2",
+    "R6.1",
+    "U3.3"
+   ],
+   "$1N22192": [
+    "C1.2",
+    "D2.2",
+    "D3.1",
+    "U4.2",
+    "U4.6"
+   ],
+   "$1N23204": [
+    "D2.1",
+    "R5.1"
+   ],
+   "$1N6954": [
+    "LED1.1",
+    "R1.2"
+   ],
+   "$1N9962": [
+    "C2.1",
+    "U4.5"
+   ],
+   "GND": [
+    "C1.1",
+    "C2.2",
+    "C4.1",
+    "C5.2",
+    "DC1.2",
+    "DC1.3",
+    "LED1.2",
+    "P2.1",
+    "P2.2",
+    "P5.1",
+    "P5.2",
+    "P6.1",
+    "P6.2",
+    "R10.1",
+    "R3.1",
+    "R6.2",
+    "R9.1",
+    "U1.1",
+    "U3.4",
+    "U4.1"
+   ],
+   "VCC": [
+    "C5.1",
+    "D1.1",
+    "R4.1",
+    "R8.3",
+    "U3.8",
+    "U4.4",
+    "U4.8"
+   ],
+   "VCC_IN": [
+    "D1.2",
+    "DC1.1",
+    "P1.1",
+    "P1.2",
+    "R1.1",
+    "U1.2"
+   ],
+   "VO1": [
+    "C4.2",
+    "C6.1",
+    "P3.1",
+    "P3.2",
+    "U4.3"
+   ],
+   "VO2": [
+    "C8.2",
+    "P4.1",
+    "P4.2",
+    "R9.2"
+   ]
+  },
+  "drc": {
+   "broken": false,
+   "state": "failed",
+   "totalCount": 1,
+   "failedItems": 0,
+   "violations": [
+    {
+     "ruleName": "Import Changes",
+     "errorType": "Netlist Error",
+     "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+     "obj1": "",
+     "obj2": "",
+     "obj1Type": "Schematic Netlist",
+     "obj2Type": "PCB Netlist"
+    }
+   ]
+  }
+ },
+ "consistency": {
+  "match": false,
+  "differences": [
+   {
+    "pin": "D2.1",
+    "schematicNet": "$1N10660",
+    "pcbNet": "$1N23204"
+   },
+   {
+    "pin": "R5.1",
+    "schematicNet": "$1N10660",
+    "pcbNet": "$1N23204"
+   }
+  ]
+ },
+ "source": {
+  "projectPath": "E:\\DeepSeekHarnessData\\workspace\\revguard\\examples\\project\\quickstart.eprj2"
+ }
+}

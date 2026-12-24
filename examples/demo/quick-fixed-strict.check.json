@@ -1,0 +1,1633 @@
+{
+ "schema": "revguard.gate/1",
+ "verdict": "FAIL",
+ "checkedAt": "2026-12-25T00:20:59+08:00",
+ "contract": {
+  "id": "quickstart-import-strict",
+  "title": "快速入门工程：同步 PCB 与原理图（导入变更，严格档：要求 PCB DRC 清零）"
+ },
+ "summary": {
+  "total": 119,
+  "passed": 117,
+  "failed": 2
+ },
+ "checks": [
+  {
+   "id": "preserve.net.$1N10436",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N10436",
+   "status": "PASS",
+   "message": "网络 $1N10436：基线 5 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "D3.2",
+     "R5.3",
+     "R8.1",
+     "R8.2",
+     "U4.7"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "D3.2",
+     "R5.3",
+     "R8.1",
+     "R8.2",
+     "U4.7"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N10660",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N10660",
+   "status": "PASS",
+   "message": "网络 $1N10660：基线 3 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "D2.1",
+     "R5.1",
+     "R5.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "D2.1",
+     "R5.1",
+     "R5.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N13327",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N13327",
+   "status": "PASS",
+   "message": "网络 $1N13327：基线 2 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C6.2",
+     "R2.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C6.2",
+     "R2.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N13796",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N13796",
+   "status": "PASS",
+   "message": "网络 $1N13796：基线 3 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "R11.1",
+     "R2.1",
+     "R3.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "R11.1",
+     "R2.1",
+     "R3.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N14821",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N14821",
+   "status": "PASS",
+   "message": "网络 $1N14821：基线 5 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C3.2",
+     "C7.2",
+     "R10.2",
+     "R10.3",
+     "R11.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C3.2",
+     "C7.2",
+     "R10.2",
+     "R10.3",
+     "R11.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N15445",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N15445",
+   "status": "PASS",
+   "message": "网络 $1N15445：基线 4 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C7.1",
+     "C8.1",
+     "R7.1",
+     "U3.1"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C7.1",
+     "C8.1",
+     "R7.1",
+     "U3.1"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N15475",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N15475",
+   "status": "PASS",
+   "message": "网络 $1N15475：基线 3 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C3.1",
+     "R7.2",
+     "U3.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C3.1",
+     "R7.2",
+     "U3.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N15740",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N15740",
+   "status": "PASS",
+   "message": "网络 $1N15740：基线 3 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "R4.2",
+     "R6.1",
+     "U3.3"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "R4.2",
+     "R6.1",
+     "U3.3"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N22192",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N22192",
+   "status": "PASS",
+   "message": "网络 $1N22192：基线 5 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C1.2",
+     "D2.2",
+     "D3.1",
+     "U4.2",
+     "U4.6"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C1.2",
+     "D2.2",
+     "D3.1",
+     "U4.2",
+     "U4.6"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N6954",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N6954",
+   "status": "PASS",
+   "message": "网络 $1N6954：基线 2 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "LED1.1",
+     "R1.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "LED1.1",
+     "R1.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.$1N9962",
+   "kind": "preserve.net",
+   "title": "保留网络 $1N9962",
+   "status": "PASS",
+   "message": "网络 $1N9962：基线 2 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C2.1",
+     "U4.5"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C2.1",
+     "U4.5"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.GND",
+   "kind": "preserve.net",
+   "title": "保留网络 GND",
+   "status": "PASS",
+   "message": "网络 GND：基线 20 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C1.1",
+     "C2.2",
+     "C4.1",
+     "C5.2",
+     "DC1.2",
+     "DC1.3",
+     "LED1.2",
+     "P2.1",
+     "P2.2",
+     "P5.1",
+     "P5.2",
+     "P6.1",
+     "P6.2",
+     "R10.1",
+     "R3.1",
+     "R6.2",
+     "R9.1",
+     "U1.1",
+     "U3.4",
+     "U4.1"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C1.1",
+     "C2.2",
+     "C4.1",
+     "C5.2",
+     "DC1.2",
+     "DC1.3",
+     "LED1.2",
+     "P2.1",
+     "P2.2",
+     "P5.1",
+     "P5.2",
+     "P6.1",
+     "P6.2",
+     "R10.1",
+     "R3.1",
+     "R6.2",
+     "R9.1",
+     "U1.1",
+     "U3.4",
+     "U4.1"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.VCC",
+   "kind": "preserve.net",
+   "title": "保留网络 VCC",
+   "status": "PASS",
+   "message": "网络 VCC：基线 7 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C5.1",
+     "D1.1",
+     "R4.1",
+     "R8.3",
+     "U3.8",
+     "U4.4",
+     "U4.8"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C5.1",
+     "D1.1",
+     "R4.1",
+     "R8.3",
+     "U3.8",
+     "U4.4",
+     "U4.8"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.VCC_IN",
+   "kind": "preserve.net",
+   "title": "保留网络 VCC_IN",
+   "status": "PASS",
+   "message": "网络 VCC_IN：基线 6 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "D1.2",
+     "DC1.1",
+     "P1.1",
+     "P1.2",
+     "R1.1",
+     "U1.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "D1.2",
+     "DC1.1",
+     "P1.1",
+     "P1.2",
+     "R1.1",
+     "U1.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.VO1",
+   "kind": "preserve.net",
+   "title": "保留网络 VO1",
+   "status": "PASS",
+   "message": "网络 VO1：基线 5 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C4.2",
+     "C6.1",
+     "P3.1",
+     "P3.2",
+     "U4.3"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C4.2",
+     "C6.1",
+     "P3.1",
+     "P3.2",
+     "U4.3"
+    ]
+   }
+  },
+  {
+   "id": "preserve.net.VO2",
+   "kind": "preserve.net",
+   "title": "保留网络 VO2",
+   "status": "PASS",
+   "message": "网络 VO2：基线 4 引脚 保持不变",
+   "expected": {
+    "pins": [
+     "C8.2",
+     "P4.1",
+     "P4.2",
+     "R9.2"
+    ],
+    "allowAdd": false,
+    "allowRemove": false
+   },
+   "actual": {
+    "pins": [
+     "C8.2",
+     "P4.1",
+     "P4.2",
+     "R9.2"
+    ]
+   }
+  },
+  {
+   "id": "preserve.component.C1",
+   "kind": "preserve.component",
+   "title": "保留器件 C1",
+   "status": "PASS",
+   "message": "器件 C1 存在（CD1H473KC9BER1E000）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.C2",
+   "kind": "preserve.component",
+   "title": "保留器件 C2",
+   "status": "PASS",
+   "message": "器件 C2 存在（CT4-0805B103K500F1）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.C3",
+   "kind": "preserve.component",
+   "title": "保留器件 C3",
+   "status": "PASS",
+   "message": "器件 C3 存在（DCS104M26Y5UF6FJ5A0）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.C4",
+   "kind": "preserve.component",
+   "title": "保留器件 C4",
+   "status": "PASS",
+   "message": "器件 C4 存在（DCS104M26Y5UF6FJ5A0）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.C5",
+   "kind": "preserve.component",
+   "title": "保留器件 C5",
+   "status": "PASS",
+   "message": "器件 C5 存在（RF063M101LO8*16TA-1A1E）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.C6",
+   "kind": "preserve.component",
+   "title": "保留器件 C6",
+   "status": "PASS",
+   "message": "器件 C6 存在（LW100M2501017PV4）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.C7",
+   "kind": "preserve.component",
+   "title": "保留器件 C7",
+   "status": "PASS",
+   "message": "器件 C7 存在（DCS104M26Y5UF6FJ5A0）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.C8",
+   "kind": "preserve.component",
+   "title": "保留器件 C8",
+   "status": "PASS",
+   "message": "器件 C8 存在（LW100M2501017PV4）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.D1",
+   "kind": "preserve.component",
+   "title": "保留器件 D1",
+   "status": "PASS",
+   "message": "器件 D1 存在（1N4148TR）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.D2",
+   "kind": "preserve.component",
+   "title": "保留器件 D2",
+   "status": "PASS",
+   "message": "器件 D2 存在（1N4148TR）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.D3",
+   "kind": "preserve.component",
+   "title": "保留器件 D3",
+   "status": "PASS",
+   "message": "器件 D3 存在（1N4148TR）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.DC1",
+   "kind": "preserve.component",
+   "title": "保留器件 DC1",
+   "status": "PASS",
+   "message": "器件 DC1 存在（DC005-T20）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.LED1",
+   "kind": "preserve.component",
+   "title": "保留器件 LED1",
+   "status": "PASS",
+   "message": "器件 LED1 存在（204-10SDRD/S530-A3-L）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.P1",
+   "kind": "preserve.component",
+   "title": "保留器件 P1",
+   "status": "PASS",
+   "message": "器件 P1 存在（2.54-1*2P母）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.P2",
+   "kind": "preserve.component",
+   "title": "保留器件 P2",
+   "status": "PASS",
+   "message": "器件 P2 存在（2.54-1*2P母）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.P3",
+   "kind": "preserve.component",
+   "title": "保留器件 P3",
+   "status": "PASS",
+   "message": "器件 P3 存在（2.54-1*2P母）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.P4",
+   "kind": "preserve.component",
+   "title": "保留器件 P4",
+   "status": "PASS",
+   "message": "器件 P4 存在（2.54-1*2P母）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.P5",
+   "kind": "preserve.component",
+   "title": "保留器件 P5",
+   "status": "PASS",
+   "message": "器件 P5 存在（2.54-1*2P母）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.P6",
+   "kind": "preserve.component",
+   "title": "保留器件 P6",
+   "status": "PASS",
+   "message": "器件 P6 存在（2.54-1*2P母）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R1",
+   "kind": "preserve.component",
+   "title": "保留器件 R1",
+   "status": "PASS",
+   "message": "器件 R1 存在（MFR-25JT-52-1K）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R10",
+   "kind": "preserve.component",
+   "title": "保留器件 R10",
+   "status": "PASS",
+   "message": "器件 R10 存在（3296W-1-101LF）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R11",
+   "kind": "preserve.component",
+   "title": "保留器件 R11",
+   "status": "PASS",
+   "message": "器件 R11 存在（MF1/4W-8.2KΩ±1%T52_1）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R2",
+   "kind": "preserve.component",
+   "title": "保留器件 R2",
+   "status": "PASS",
+   "message": "器件 R2 存在（MFR0W4F2002A50）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R3",
+   "kind": "preserve.component",
+   "title": "保留器件 R3",
+   "status": "PASS",
+   "message": "器件 R3 存在（MFR0W4F1003A50）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R4",
+   "kind": "preserve.component",
+   "title": "保留器件 R4",
+   "status": "PASS",
+   "message": "器件 R4 存在（MFR-25FTE52-47K）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R5",
+   "kind": "preserve.component",
+   "title": "保留器件 R5",
+   "status": "PASS",
+   "message": "器件 R5 存在（3296W-1-103）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R6",
+   "kind": "preserve.component",
+   "title": "保留器件 R6",
+   "status": "PASS",
+   "message": "器件 R6 存在（MFR-25FTE52-47K）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R7",
+   "kind": "preserve.component",
+   "title": "保留器件 R7",
+   "status": "PASS",
+   "message": "器件 R7 存在（MF1/4W ±1% 16K STB5）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R8",
+   "kind": "preserve.component",
+   "title": "保留器件 R8",
+   "status": "PASS",
+   "message": "器件 R8 存在（3296W-1-103）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.R9",
+   "kind": "preserve.component",
+   "title": "保留器件 R9",
+   "status": "PASS",
+   "message": "器件 R9 存在（MFR-25JT-52-1K）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.U1",
+   "kind": "preserve.component",
+   "title": "保留器件 U1",
+   "status": "PASS",
+   "message": "器件 U1 存在（DB301V-5.0-2P-BU-P）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.U3",
+   "kind": "preserve.component",
+   "title": "保留器件 U3",
+   "status": "PASS",
+   "message": "器件 U3 存在（TL072CP）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.component.U4",
+   "kind": "preserve.component",
+   "title": "保留器件 U4",
+   "status": "PASS",
+   "message": "器件 U4 存在（NE555DR）",
+   "expected": "present",
+   "actual": "present"
+  },
+  {
+   "id": "preserve.footprint.C1",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C1",
+   "status": "PASS",
+   "message": "器件 C1 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "expected": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "actual": "CAP-TH_L6.5-W3.0-P5.00-D0.6"
+  },
+  {
+   "id": "preserve.footprint.C2",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C2",
+   "status": "PASS",
+   "message": "器件 C2 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "expected": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "actual": "CAP-TH_L6.5-W3.0-P5.00-D0.6"
+  },
+  {
+   "id": "preserve.footprint.C3",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C3",
+   "status": "PASS",
+   "message": "器件 C3 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "expected": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "actual": "CAP-TH_L6.5-W3.0-P5.00-D0.6"
+  },
+  {
+   "id": "preserve.footprint.C4",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C4",
+   "status": "PASS",
+   "message": "器件 C4 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "expected": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "actual": "CAP-TH_L6.5-W3.0-P5.00-D0.6"
+  },
+  {
+   "id": "preserve.footprint.C5",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C5",
+   "status": "PASS",
+   "message": "器件 C5 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD",
+   "expected": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+   "actual": "CAP-TH_BD5.0-P2.00-D0.5-FD"
+  },
+  {
+   "id": "preserve.footprint.C6",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C6",
+   "status": "PASS",
+   "message": "器件 C6 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD",
+   "expected": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+   "actual": "CAP-TH_BD5.0-P2.00-D0.5-FD"
+  },
+  {
+   "id": "preserve.footprint.C7",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C7",
+   "status": "PASS",
+   "message": "器件 C7 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "expected": "CAP-TH_L6.5-W3.0-P5.00-D0.6",
+   "actual": "CAP-TH_L6.5-W3.0-P5.00-D0.6"
+  },
+  {
+   "id": "preserve.footprint.C8",
+   "kind": "preserve.footprint",
+   "title": "保留封装 C8",
+   "status": "PASS",
+   "message": "器件 C8 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD",
+   "expected": "CAP-TH_BD5.0-P2.00-D0.5-FD",
+   "actual": "CAP-TH_BD5.0-P2.00-D0.5-FD"
+  },
+  {
+   "id": "preserve.footprint.D1",
+   "kind": "preserve.footprint",
+   "title": "保留封装 D1",
+   "status": "PASS",
+   "message": "器件 D1 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+   "expected": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+   "actual": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD"
+  },
+  {
+   "id": "preserve.footprint.D2",
+   "kind": "preserve.footprint",
+   "title": "保留封装 D2",
+   "status": "PASS",
+   "message": "器件 D2 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+   "expected": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+   "actual": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD"
+  },
+  {
+   "id": "preserve.footprint.D3",
+   "kind": "preserve.footprint",
+   "title": "保留封装 D3",
+   "status": "PASS",
+   "message": "器件 D3 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+   "expected": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+   "actual": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD"
+  },
+  {
+   "id": "preserve.footprint.DC1",
+   "kind": "preserve.footprint",
+   "title": "保留封装 DC1",
+   "status": "PASS",
+   "message": "器件 DC1 封装保持 DC-IN-TH_DC005-T20",
+   "expected": "DC-IN-TH_DC005-T20",
+   "actual": "DC-IN-TH_DC005-T20"
+  },
+  {
+   "id": "preserve.footprint.LED1",
+   "kind": "preserve.footprint",
+   "title": "保留封装 LED1",
+   "status": "PASS",
+   "message": "器件 LED1 封装保持 LED-TH_BD3.8-P2.54-FD",
+   "expected": "LED-TH_BD3.8-P2.54-FD",
+   "actual": "LED-TH_BD3.8-P2.54-FD"
+  },
+  {
+   "id": "preserve.footprint.P1",
+   "kind": "preserve.footprint",
+   "title": "保留封装 P1",
+   "status": "PASS",
+   "message": "器件 P1 封装保持 HDR-TH_2P-P2.54-V-F",
+   "expected": "HDR-TH_2P-P2.54-V-F",
+   "actual": "HDR-TH_2P-P2.54-V-F"
+  },
+  {
+   "id": "preserve.footprint.P2",
+   "kind": "preserve.footprint",
+   "title": "保留封装 P2",
+   "status": "PASS",
+   "message": "器件 P2 封装保持 HDR-TH_2P-P2.54-V-F",
+   "expected": "HDR-TH_2P-P2.54-V-F",
+   "actual": "HDR-TH_2P-P2.54-V-F"
+  },
+  {
+   "id": "preserve.footprint.P3",
+   "kind": "preserve.footprint",
+   "title": "保留封装 P3",
+   "status": "PASS",
+   "message": "器件 P3 封装保持 HDR-TH_2P-P2.54-V-F",
+   "expected": "HDR-TH_2P-P2.54-V-F",
+   "actual": "HDR-TH_2P-P2.54-V-F"
+  },
+  {
+   "id": "preserve.footprint.P4",
+   "kind": "preserve.footprint",
+   "title": "保留封装 P4",
+   "status": "PASS",
+   "message": "器件 P4 封装保持 HDR-TH_2P-P2.54-V-F",
+   "expected": "HDR-TH_2P-P2.54-V-F",
+   "actual": "HDR-TH_2P-P2.54-V-F"
+  },
+  {
+   "id": "preserve.footprint.P5",
+   "kind": "preserve.footprint",
+   "title": "保留封装 P5",
+   "status": "PASS",
+   "message": "器件 P5 封装保持 HDR-TH_2P-P2.54-V-F",
+   "expected": "HDR-TH_2P-P2.54-V-F",
+   "actual": "HDR-TH_2P-P2.54-V-F"
+  },
+  {
+   "id": "preserve.footprint.P6",
+   "kind": "preserve.footprint",
+   "title": "保留封装 P6",
+   "status": "PASS",
+   "message": "器件 P6 封装保持 HDR-TH_2P-P2.54-V-F",
+   "expected": "HDR-TH_2P-P2.54-V-F",
+   "actual": "HDR-TH_2P-P2.54-V-F"
+  },
+  {
+   "id": "preserve.footprint.R1",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R1",
+   "status": "PASS",
+   "message": "器件 R1 封装保持 RES-TH_BD2.2-L6.5-P10.50-D0.6",
+   "expected": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+   "actual": "RES-TH_BD2.2-L6.5-P10.50-D0.6"
+  },
+  {
+   "id": "preserve.footprint.R10",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R10",
+   "status": "PASS",
+   "message": "器件 R10 封装保持 RES-ADJ-TH_3296W",
+   "expected": "RES-ADJ-TH_3296W",
+   "actual": "RES-ADJ-TH_3296W"
+  },
+  {
+   "id": "preserve.footprint.R11",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R11",
+   "status": "PASS",
+   "message": "器件 R11 封装保持 RES-TH_BD2.3-L6.5-P10.50-D0.5",
+   "expected": "RES-TH_BD2.3-L6.5-P10.50-D0.5",
+   "actual": "RES-TH_BD2.3-L6.5-P10.50-D0.5"
+  },
+  {
+   "id": "preserve.footprint.R2",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R2",
+   "status": "PASS",
+   "message": "器件 R2 封装保持 RES-TH_BD2.2-L6.5-P10.50-D0.6",
+   "expected": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+   "actual": "RES-TH_BD2.2-L6.5-P10.50-D0.6"
+  },
+  {
+   "id": "preserve.footprint.R3",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R3",
+   "status": "PASS",
+   "message": "器件 R3 封装保持 RES-TH_BD2.5-L6.5-P10.50-D0.6",
+   "expected": "RES-TH_BD2.5-L6.5-P10.50-D0.6",
+   "actual": "RES-TH_BD2.5-L6.5-P10.50-D0.6"
+  },
+  {
+   "id": "preserve.footprint.R4",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R4",
+   "status": "PASS",
+   "message": "器件 R4 封装保持 RES-TH_BD2.4-L6.3-P10.30-D0.6",
+   "expected": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+   "actual": "RES-TH_BD2.4-L6.3-P10.30-D0.6"
+  },
+  {
+   "id": "preserve.footprint.R5",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R5",
+   "status": "PASS",
+   "message": "器件 R5 封装保持 RES-ADJ-TH_3296W",
+   "expected": "RES-ADJ-TH_3296W",
+   "actual": "RES-ADJ-TH_3296W"
+  },
+  {
+   "id": "preserve.footprint.R6",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R6",
+   "status": "PASS",
+   "message": "器件 R6 封装保持 RES-TH_BD2.4-L6.3-P10.30-D0.6",
+   "expected": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+   "actual": "RES-TH_BD2.4-L6.3-P10.30-D0.6"
+  },
+  {
+   "id": "preserve.footprint.R7",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R7",
+   "status": "PASS",
+   "message": "器件 R7 封装保持 RES-TH_BD2.4-L6.3-P10.30-D0.6",
+   "expected": "RES-TH_BD2.4-L6.3-P10.30-D0.6",
+   "actual": "RES-TH_BD2.4-L6.3-P10.30-D0.6"
+  },
+  {
+   "id": "preserve.footprint.R8",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R8",
+   "status": "PASS",
+   "message": "器件 R8 封装保持 RES-ADJ-TH_3296W",
+   "expected": "RES-ADJ-TH_3296W",
+   "actual": "RES-ADJ-TH_3296W"
+  },
+  {
+   "id": "preserve.footprint.R9",
+   "kind": "preserve.footprint",
+   "title": "保留封装 R9",
+   "status": "PASS",
+   "message": "器件 R9 封装保持 RES-TH_BD2.2-L6.5-P10.50-D0.6",
+   "expected": "RES-TH_BD2.2-L6.5-P10.50-D0.6",
+   "actual": "RES-TH_BD2.2-L6.5-P10.50-D0.6"
+  },
+  {
+   "id": "preserve.footprint.U1",
+   "kind": "preserve.footprint",
+   "title": "保留封装 U1",
+   "status": "PASS",
+   "message": "器件 U1 封装保持 CONN-TH_2P-P5.00_DB301V-5.0-2P-BU-P",
+   "expected": "CONN-TH_2P-P5.00_DB301V-5.0-2P-BU-P",
+   "actual": "CONN-TH_2P-P5.00_DB301V-5.0-2P-BU-P"
+  },
+  {
+   "id": "preserve.footprint.U3",
+   "kind": "preserve.footprint",
+   "title": "保留封装 U3",
+   "status": "PASS",
+   "message": "器件 U3 封装保持 DIP-8_L9.6-W6.4-P2.54-LS7.6-BL-1_1",
+   "expected": "DIP-8_L9.6-W6.4-P2.54-LS7.6-BL-1_1",
+   "actual": "DIP-8_L9.6-W6.4-P2.54-LS7.6-BL-1_1"
+  },
+  {
+   "id": "preserve.footprint.U4",
+   "kind": "preserve.footprint",
+   "title": "保留封装 U4",
+   "status": "PASS",
+   "message": "器件 U4 封装保持 PDIP-8_L9.5-W6.4-P2.54-LS7.6-BL",
+   "expected": "PDIP-8_L9.5-W6.4-P2.54-LS7.6-BL",
+   "actual": "PDIP-8_L9.5-W6.4-P2.54-LS7.6-BL"
+  },
+  {
+   "id": "preserve.bomPart.C1",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C1",
+   "status": "PASS",
+   "message": "器件 C1 料号保持 C263197",
+   "expected": "C263197",
+   "actual": "C263197"
+  },
+  {
+   "id": "preserve.bomPart.C2",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C2",
+   "status": "PASS",
+   "message": "器件 C2 料号保持 C169112",
+   "expected": "C169112",
+   "actual": "C169112"
+  },
+  {
+   "id": "preserve.bomPart.C3",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C3",
+   "status": "PASS",
+   "message": "器件 C3 料号保持 C2896063",
+   "expected": "C2896063",
+   "actual": "C2896063"
+  },
+  {
+   "id": "preserve.bomPart.C4",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C4",
+   "status": "PASS",
+   "message": "器件 C4 料号保持 C2896063",
+   "expected": "C2896063",
+   "actual": "C2896063"
+  },
+  {
+   "id": "preserve.bomPart.C5",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C5",
+   "status": "PASS",
+   "message": "器件 C5 料号保持 C516329",
+   "expected": "C516329",
+   "actual": "C516329"
+  },
+  {
+   "id": "preserve.bomPart.C6",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C6",
+   "status": "PASS",
+   "message": "器件 C6 料号保持 C2847239",
+   "expected": "C2847239",
+   "actual": "C2847239"
+  },
+  {
+   "id": "preserve.bomPart.C7",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C7",
+   "status": "PASS",
+   "message": "器件 C7 料号保持 C2896063",
+   "expected": "C2896063",
+   "actual": "C2896063"
+  },
+  {
+   "id": "preserve.bomPart.C8",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 C8",
+   "status": "PASS",
+   "message": "器件 C8 料号保持 C2847239",
+   "expected": "C2847239",
+   "actual": "C2847239"
+  },
+  {
+   "id": "preserve.bomPart.D1",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 D1",
+   "status": "PASS",
+   "message": "器件 D1 料号保持 C84410",
+   "expected": "C84410",
+   "actual": "C84410"
+  },
+  {
+   "id": "preserve.bomPart.D2",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 D2",
+   "status": "PASS",
+   "message": "器件 D2 料号保持 C84410",
+   "expected": "C84410",
+   "actual": "C84410"
+  },
+  {
+   "id": "preserve.bomPart.D3",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 D3",
+   "status": "PASS",
+   "message": "器件 D3 料号保持 C84410",
+   "expected": "C84410",
+   "actual": "C84410"
+  },
+  {
+   "id": "preserve.bomPart.DC1",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 DC1",
+   "status": "PASS",
+   "message": "器件 DC1 料号保持 C111567",
+   "expected": "C111567",
+   "actual": "C111567"
+  },
+  {
+   "id": "preserve.bomPart.LED1",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 LED1",
+   "status": "PASS",
+   "message": "器件 LED1 料号保持 C84774",
+   "expected": "C84774",
+   "actual": "C84774"
+  },
+  {
+   "id": "preserve.bomPart.P1",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 P1",
+   "status": "PASS",
+   "message": "器件 P1 料号保持 C49661",
+   "expected": "C49661",
+   "actual": "C49661"
+  },
+  {
+   "id": "preserve.bomPart.P2",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 P2",
+   "status": "PASS",
+   "message": "器件 P2 料号保持 C49661",
+   "expected": "C49661",
+   "actual": "C49661"
+  },
+  {
+   "id": "preserve.bomPart.P3",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 P3",
+   "status": "PASS",
+   "message": "器件 P3 料号保持 C49661",
+   "expected": "C49661",
+   "actual": "C49661"
+  },
+  {
+   "id": "preserve.bomPart.P4",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 P4",
+   "status": "PASS",
+   "message": "器件 P4 料号保持 C49661",
+   "expected": "C49661",
+   "actual": "C49661"
+  },
+  {
+   "id": "preserve.bomPart.P5",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 P5",
+   "status": "PASS",
+   "message": "器件 P5 料号保持 C49661",
+   "expected": "C49661",
+   "actual": "C49661"
+  },
+  {
+   "id": "preserve.bomPart.P6",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 P6",
+   "status": "PASS",
+   "message": "器件 P6 料号保持 C49661",
+   "expected": "C49661",
+   "actual": "C49661"
+  },
+  {
+   "id": "preserve.bomPart.R1",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R1",
+   "status": "PASS",
+   "message": "器件 R1 料号保持 C176465",
+   "expected": "C176465",
+   "actual": "C176465"
+  },
+  {
+   "id": "preserve.bomPart.R10",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R10",
+   "status": "PASS",
+   "message": "器件 R10 料号保持 C83688",
+   "expected": "C83688",
+   "actual": "C83688"
+  },
+  {
+   "id": "preserve.bomPart.R11",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R11",
+   "status": "PASS",
+   "message": "器件 R11 料号保持 C714014",
+   "expected": "C714014",
+   "actual": "C714014"
+  },
+  {
+   "id": "preserve.bomPart.R2",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R2",
+   "status": "PASS",
+   "message": "器件 R2 料号保持 C58594",
+   "expected": "C58594",
+   "actual": "C58594"
+  },
+  {
+   "id": "preserve.bomPart.R3",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R3",
+   "status": "PASS",
+   "message": "器件 R3 料号保持 C58597",
+   "expected": "C58597",
+   "actual": "C58597"
+  },
+  {
+   "id": "preserve.bomPart.R4",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R4",
+   "status": "PASS",
+   "message": "器件 R4 料号保持 C173021",
+   "expected": "C173021",
+   "actual": "C173021"
+  },
+  {
+   "id": "preserve.bomPart.R5",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R5",
+   "status": "PASS",
+   "message": "器件 R5 料号保持 C330432",
+   "expected": "C330432",
+   "actual": "C330432"
+  },
+  {
+   "id": "preserve.bomPart.R6",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R6",
+   "status": "PASS",
+   "message": "器件 R6 料号保持 C173021",
+   "expected": "C173021",
+   "actual": "C173021"
+  },
+  {
+   "id": "preserve.bomPart.R7",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R7",
+   "status": "PASS",
+   "message": "器件 R7 料号保持 C337151",
+   "expected": "C337151",
+   "actual": "C337151"
+  },
+  {
+   "id": "preserve.bomPart.R8",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R8",
+   "status": "PASS",
+   "message": "器件 R8 料号保持 C330432",
+   "expected": "C330432",
+   "actual": "C330432"
+  },
+  {
+   "id": "preserve.bomPart.R9",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 R9",
+   "status": "PASS",
+   "message": "器件 R9 料号保持 C176465",
+   "expected": "C176465",
+   "actual": "C176465"
+  },
+  {
+   "id": "preserve.bomPart.U1",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 U1",
+   "status": "PASS",
+   "message": "器件 U1 料号保持 C430621",
+   "expected": "C430621",
+   "actual": "C430621"
+  },
+  {
+   "id": "preserve.bomPart.U3",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 U3",
+   "status": "PASS",
+   "message": "器件 U3 料号保持 C7236",
+   "expected": "C7236",
+   "actual": "C7236"
+  },
+  {
+   "id": "preserve.bomPart.U4",
+   "kind": "preserve.bomPart",
+   "title": "保留料号 U4",
+   "status": "PASS",
+   "message": "器件 U4 料号保持 C7593",
+   "expected": "C7593",
+   "actual": "C7593"
+  },
+  {
+   "id": "gate.pcbSchematicNetlistMatch",
+   "kind": "gate",
+   "title": "PCB 与原理图网表一致",
+   "status": "PASS",
+   "message": "PCB 网表与原理图网表一致",
+   "expected": "match",
+   "actual": {
+    "match": true,
+    "differenceCount": 0
+   }
+  },
+  {
+   "id": "gate.maxNewPcbViolations",
+   "kind": "gate",
+   "title": "不引入新的 PCB DRC 违规",
+   "status": "FAIL",
+   "message": "新增 PCB DRC 违规 9 条，超过上限 0：[safeClearance/Safe Spacing] safeClearance; [safeClearance/Safe Spacing] safeClearance; [safeClearance/Safe Spacing] safeClearance",
+   "expected": {
+    "maxNew": 0
+   },
+   "actual": {
+    "newViolations": [
+     {
+      "ruleName": "safeClearance",
+      "errorType": "Safe Spacing",
+      "explanation": "safeClearance",
+      "obj1": "e134",
+      "obj2": "e1437",
+      "obj1Type": "Track",
+      "obj2Type": "TearDrop"
+     },
+     {
+      "ruleName": "safeClearance",
+      "errorType": "Safe Spacing",
+      "explanation": "safeClearance",
+      "obj1": "e134",
+      "obj2": "e1441",
+      "obj1Type": "Track",
+      "obj2Type": "TearDrop"
+     },
+     {
+      "ruleName": "safeClearance",
+      "errorType": "Safe Spacing",
+      "explanation": "safeClearance",
+      "obj1": "e135",
+      "obj2": "e1441",
+      "obj1Type": "Track",
+      "obj2Type": "TearDrop"
+     },
+     {
+      "ruleName": "safeClearance",
+      "errorType": "Safe Spacing",
+      "explanation": "safeClearance",
+      "obj1": "e1437",
+      "obj2": "e68e5",
+      "obj1Type": "TearDrop",
+      "obj2Type": "Hole"
+     },
+     {
+      "ruleName": "safeClearance",
+      "errorType": "Safe Spacing",
+      "explanation": "safeClearance",
+      "obj1": "e1441",
+      "obj2": "e70e7",
+      "obj1Type": "TearDrop",
+      "obj2Type": "Hole"
+     },
+     {
+      "ruleName": "Common",
+      "errorType": "No Connection",
+      "explanation": "Common",
+      "obj1": "e1437",
+      "obj2": "",
+      "obj1Type": "Teardrop",
+      "obj2Type": ""
+     },
+     {
+      "ruleName": "Common",
+      "errorType": "No Connection",
+      "explanation": "Common",
+      "obj1": "e1441",
+      "obj2": "",
+      "obj1Type": "Teardrop",
+      "obj2Type": ""
+     },
+     {
+      "ruleName": "Common",
+      "errorType": "No Connection",
+      "explanation": "Common",
+      "obj1": "e68e5",
+      "obj2": "",
+      "obj1Type": "TH Pad",
+      "obj2Type": ""
+     },
+     {
+      "ruleName": "Common",
+      "errorType": "No Connection",
+      "explanation": "Common",
+      "obj1": "e68e4",
+      "obj2": "",
+      "obj1Type": "TH Pad",
+      "obj2Type": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "gate.maxPcbDrcViolations",
+   "kind": "gate",
+   "title": "PCB DRC 违规总数 ≤ 0",
+   "status": "FAIL",
+   "message": "候选 PCB DRC 违规总数 11（上限 0）",
+   "expected": {
+    "max": 0
+   },
+   "actual": {
+    "total": 11
+   }
+  },
+  {
+   "id": "gate.maxNewSchematicErrors",
+   "kind": "gate",
+   "title": "不引入新的原理图 DRC 错误",
+   "status": "PASS",
+   "message": "新增原理图 DRC error 0 条（上限 0）",
+   "expected": {
+    "maxNew": 0
+   },
+   "actual": {
+    "newErrors": []
+   }
+  }
+ ],
+ "diff": {
+  "nets": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "components": {
+   "added": [],
+   "removed": [],
+   "changed": []
+  },
+  "pcbDrc": {
+   "before": {
+    "state": "failed",
+    "totalCount": 1
+   },
+   "after": {
+    "state": "failed",
+    "totalCount": 11
+   },
+   "newViolations": [
+    {
+     "ruleName": "safeClearance",
+     "errorType": "Safe Spacing",
+     "explanation": "safeClearance",
+     "obj1": "e134",
+     "obj2": "e1437",
+     "obj1Type": "Track",
+     "obj2Type": "TearDrop"
+    },
+    {
+     "ruleName": "safeClearance",
+     "errorType": "Safe Spacing",
+     "explanation": "safeClearance",
+     "obj1": "e134",
+     "obj2": "e1441",
+     "obj1Type": "Track",
+     "obj2Type": "TearDrop"
+    },
+    {
+     "ruleName": "safeClearance",
+     "errorType": "Safe Spacing",
+     "explanation": "safeClearance",
+     "obj1": "e135",
+     "obj2": "e1441",
+     "obj1Type": "Track",
+     "obj2Type": "TearDrop"
+    },
+    {
+     "ruleName": "safeClearance",
+     "errorType": "Safe Spacing",
+     "explanation": "safeClearance",
+     "obj1": "e1437",
+     "obj2": "e68e5",
+     "obj1Type": "TearDrop",
+     "obj2Type": "Hole"
+    },
+    {
+     "ruleName": "safeClearance",
+     "errorType": "Safe Spacing",
+     "explanation": "safeClearance",
+     "obj1": "e1441",
+     "obj2": "e70e7",
+     "obj1Type": "TearDrop",
+     "obj2Type": "Hole"
+    },
+    {
+     "ruleName": "Common",
+     "errorType": "No Connection",
+     "explanation": "Common",
+     "obj1": "e1437",
+     "obj2": "",
+     "obj1Type": "Teardrop",
+     "obj2Type": ""
+    },
+    {
+     "ruleName": "Common",
+     "errorType": "No Connection",
+     "explanation": "Common",
+     "obj1": "e1441",
+     "obj2": "",
+     "obj1Type": "Teardrop",
+     "obj2Type": ""
+    },
+    {
+     "ruleName": "Common",
+     "errorType": "No Connection",
+     "explanation": "Common",
+     "obj1": "e68e5",
+     "obj2": "",
+     "obj1Type": "TH Pad",
+     "obj2Type": ""
+    },
+    {
+     "ruleName": "Common",
+     "errorType": "No Connection",
+     "explanation": "Common",
+     "obj1": "e68e4",
+     "obj2": "",
+     "obj1Type": "TH Pad",
+     "obj2Type": ""
+    }
+   ],
+   "fixedViolations": [
+    {
+     "ruleName": "Import Changes",
+     "errorType": "Netlist Error",
+     "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+     "obj1": "",
+     "obj2": "",
+     "obj1Type": "Schematic Netlist",
+     "obj2Type": "PCB Netlist"
+    }
+   ]
+  },
+  "schematicDrc": {
+   "before": {
+    "errors": 0,
+    "warnings": 1
+   },
+   "after": {
+    "errors": 0,
+    "warnings": 1
+   },
+   "newViolations": [],
+   "fixedViolations": []
+  },
+  "consistency": {
+   "before": false,
+   "after": true,
+   "candidateDifferences": []
+  }
+ },
+ "baseline": {
+  "createdAt": "2026-12-25T00:17:39+08:00",
+  "project": "quickstart",
+  "nets": 16,
+  "components": 33,
+  "pcbDrc": {
+   "state": "failed",
+   "totalCount": 1
+  },
+  "schematicDrc": {
+   "errors": 0,
+   "warnings": 1
+  },
+  "pcbMatchesSchematic": false
+ },
+ "candidate": {
+  "createdAt": "2026-12-25T00:20:59+08:00",
+  "project": "quick-fixed-1798129207",
+  "nets": 16,
+  "components": 33,
+  "pcbDrc": {
+   "state": "failed",
+   "totalCount": 11
+  },
+  "schematicDrc": {
+   "errors": 0,
+   "warnings": 1
+  },
+  "pcbMatchesSchematic": true
+ }
+}
