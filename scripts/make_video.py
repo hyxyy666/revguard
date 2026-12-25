@@ -613,7 +613,7 @@ def draw_outro(d: ImageDraw.ImageDraw):
         d.text((x + w / 2, 509), p, font=pf, fill=(153, 246, 228), anchor="mm")
         x += w + 24
     d.text((W / 2, 640), "#嘉立创EDA AI生态热身赛", font=font_sans_b(54), fill=(253, 224, 71), anchor="mm")
-    d.text((W / 2, 744), "仓库地址：github.com/<你的账号>/revguard（发布前替换占位）",
+    d.text((W / 2, 744), "仓库地址：github.com/hyxyy666/revguard",
            font=font_sans(28), fill=MUTED, anchor="mm")
 
 

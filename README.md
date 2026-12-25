@@ -136,7 +136,7 @@ python -m revguard check --baseline examples/demo/quick-baseline.json --candidat
 **获取代码**
 
 ```powershell
-git clone https://github.com/<你的账号>/revguard.git
+git clone https://github.com/hyxyy666/revguard.git
 cd revguard
 ```
 
