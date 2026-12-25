@@ -6,7 +6,7 @@
 
 RevGuard 是面向 **嘉立创EDA专业版（lceda-pro CLI）** 的改板验收工具：把「这次改板能接受吗」写成一份机器可校验的 **改板合同**，用真实工程快照对比基线与候选，逐项给出 **PASS / FAIL**、证据与评审报告。
 
-拟报名赛道：**AI Agent 赛道**（Agent Skill + Workflow，模型经 DeepSeek Harness 等 Agent 宿主接入；CLI 与 MCP 作为工具层）。
+报名赛道：**AI Agent 赛道**（Agent Skill + Workflow，模型经 DeepSeek Harness 等 Agent 宿主接入；CLI 与 MCP 作为工具层；报名立项已提交，审核中）。
 
 ---
 
@@ -218,6 +218,8 @@ python -m revguard diff --baseline baseline.json --candidate candidate.json
 
 [skills/revguard/SKILL.md](skills/revguard/SKILL.md) 是一份 Agent Skill：把 `skills/revguard/` 目录放进 Agent 宿主的技能发现路径后，Agent 在用户提出「改板 / 改原理图 / 跑 import changes / 验证改板是否引入回归 / 出改板评审报告」时，会按「`doctor` → 基线快照 → 生成合同 → 改板 → 候选快照 → `check` → 读报告修复」的流程作业。安全性要求也写在 Skill 里：不得静默放宽阈值放行失败门禁，必须向用户说明并修改合同。
 
+**模型接入验证**：见 [docs/模型验证记录.md](docs/模型验证记录.md)——DeepSeek `deepseek-flash` 在 DeepSeek Harness 中读取本 Skill 并驱动 RevGuard CLI 完成离线验证：坏料号样例 FAIL 116/117（退出码 2）、评审豁免样例 PASS 119/119（退出码 0）、diff 关键数字全部一致；主会话运行记录、独立子代理复核与 JSON / Markdown 产物归档在 `docs/model-verification/`。
+
 ## 8. 测试与复验
 
 ```powershell
@@ -236,6 +238,8 @@ python -X utf8 -m unittest tests.test_e2e_eda -v
 目标验收表（逐条立项目标 / 证据 / 当前状态 / 复验方式）见 [docs/验收表.md](docs/验收表.md)。
 
 ### 演示视频
+
+在线观看：[B 站 · RevGuard 改板守门员（BV1p6Suz6Efn）](https://www.bilibili.com/video/BV1p6Suz6Efn)（2026-12-25 投稿，稿件审核中，通过后即可公开播放）。
 
 仓库自带演示成片 [docs/revguard-demo.mp4](docs/revguard-demo.mp4)（96 秒，1920×1080，30fps，H.264 + AAC，中文合成语音旁白 + 屏幕字幕），17 个分镜全部取自本仓库真实命令输出（六个离线演示案例 + 单元测试），离线可复现。成片由 `scripts/make_video.py` 生成：画面中的终端命令每次都会在仓库根目录实际执行，旁白用 edge-tts 合成（首次需联网，之后走缓存）。
 
@@ -269,7 +273,8 @@ revguard/
 ├─ scripts/build_demo.py     # 一键重建演示结果
 ├─ scripts/make_video.py     # 生成演示视频（真实命令输出 + 字幕 + 中文合成旁白）
 ├─ scripts/requirements-video.txt  # 仅生成视频用到的第三方库
-├─ docs/                     # 合同参考、目标验收表、演示视频脚本与成片 revguard-demo.mp4
+├─ docs/                     # 合同参考、目标验收表、模型验证记录、演示视频脚本与成片 revguard-demo.mp4
+│  └─ model-verification/    # 模型验证产物（运行记录、check.json、report.md、子代理复核）
 └─ skills/revguard/SKILL.md  # Agent Skill
 ```
 
