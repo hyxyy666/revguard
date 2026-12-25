@@ -1,0 +1,133 @@
+{
+ "nets": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "components": {
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ "pcbDrc": {
+  "before": {
+   "state": "failed",
+   "totalCount": 1
+  },
+  "after": {
+   "state": "failed",
+   "totalCount": 11
+  },
+  "newViolations": [
+   {
+    "ruleName": "safeClearance",
+    "errorType": "Safe Spacing",
+    "explanation": "safeClearance",
+    "obj1": "e134",
+    "obj2": "e1437",
+    "obj1Type": "Track",
+    "obj2Type": "TearDrop"
+   },
+   {
+    "ruleName": "safeClearance",
+    "errorType": "Safe Spacing",
+    "explanation": "safeClearance",
+    "obj1": "e134",
+    "obj2": "e1441",
+    "obj1Type": "Track",
+    "obj2Type": "TearDrop"
+   },
+   {
+    "ruleName": "safeClearance",
+    "errorType": "Safe Spacing",
+    "explanation": "safeClearance",
+    "obj1": "e135",
+    "obj2": "e1441",
+    "obj1Type": "Track",
+    "obj2Type": "TearDrop"
+   },
+   {
+    "ruleName": "safeClearance",
+    "errorType": "Safe Spacing",
+    "explanation": "safeClearance",
+    "obj1": "e1437",
+    "obj2": "e68e5",
+    "obj1Type": "TearDrop",
+    "obj2Type": "Hole"
+   },
+   {
+    "ruleName": "safeClearance",
+    "errorType": "Safe Spacing",
+    "explanation": "safeClearance",
+    "obj1": "e1441",
+    "obj2": "e70e7",
+    "obj1Type": "TearDrop",
+    "obj2Type": "Hole"
+   },
+   {
+    "ruleName": "Common",
+    "errorType": "No Connection",
+    "explanation": "Common",
+    "obj1": "e1437",
+    "obj2": "",
+    "obj1Type": "Teardrop",
+    "obj2Type": ""
+   },
+   {
+    "ruleName": "Common",
+    "errorType": "No Connection",
+    "explanation": "Common",
+    "obj1": "e1441",
+    "obj2": "",
+    "obj1Type": "Teardrop",
+    "obj2Type": ""
+   },
+   {
+    "ruleName": "Common",
+    "errorType": "No Connection",
+    "explanation": "Common",
+    "obj1": "e68e5",
+    "obj2": "",
+    "obj1Type": "TH Pad",
+    "obj2Type": ""
+   },
+   {
+    "ruleName": "Common",
+    "errorType": "No Connection",
+    "explanation": "Common",
+    "obj1": "e68e4",
+    "obj2": "",
+    "obj1Type": "TH Pad",
+    "obj2Type": ""
+   }
+  ],
+  "fixedViolations": [
+   {
+    "ruleName": "Import Changes",
+    "errorType": "Netlist Error",
+    "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+    "obj1": "",
+    "obj2": "",
+    "obj1Type": "Schematic Netlist",
+    "obj2Type": "PCB Netlist"
+   }
+  ]
+ },
+ "schematicDrc": {
+  "before": {
+   "errors": 0,
+   "warnings": 1
+  },
+  "after": {
+   "errors": 0,
+   "warnings": 1
+  },
+  "newViolations": [],
+  "fixedViolations": []
+ },
+ "consistency": {
+  "before": false,
+  "after": true,
+  "candidateDifferences": []
+ }
+}

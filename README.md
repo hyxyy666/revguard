@@ -6,7 +6,7 @@
 
 RevGuard 是面向 **嘉立创EDA专业版（lceda-pro CLI）** 的改板验收工具：把「这次改板能接受吗」写成一份机器可校验的 **改板合同**，用真实工程快照对比基线与候选，逐项给出 **PASS / FAIL**、证据与评审报告。
 
-报名赛道：**AI Agent 赛道**（Agent Skill + Workflow，模型经 DeepSeek Harness 等 Agent 宿主接入；CLI 与 MCP 作为工具层；报名立项已提交，审核中）。
+报名赛道：**AI Agent 赛道**（Agent Skill + Workflow，模型经 DeepSeek Harness 等 Agent 宿主接入；CLI 与 MCP 作为工具层；报名立项已提交，审核中）。模型接入已验证 **2 家厂商**：DeepSeek `deepseek-flash` 与本地 llama.cpp 运行的 Qwen3-4B（详见第 7 节）。
 
 ---
 
@@ -218,7 +218,10 @@ python -m revguard diff --baseline baseline.json --candidate candidate.json
 
 [skills/revguard/SKILL.md](skills/revguard/SKILL.md) 是一份 Agent Skill：把 `skills/revguard/` 目录放进 Agent 宿主的技能发现路径后，Agent 在用户提出「改板 / 改原理图 / 跑 import changes / 验证改板是否引入回归 / 出改板评审报告」时，会按「`doctor` → 基线快照 → 生成合同 → 改板 → 候选快照 → `check` → 读报告修复」的流程作业。安全性要求也写在 Skill 里：不得静默放宽阈值放行失败门禁，必须向用户说明并修改合同。
 
-**模型接入验证**：见 [docs/模型验证记录.md](docs/模型验证记录.md)——DeepSeek `deepseek-flash` 在 DeepSeek Harness 中读取本 Skill 并驱动 RevGuard CLI 完成离线验证：坏料号样例 FAIL 116/117（退出码 2）、评审豁免样例 PASS 119/119（退出码 0）、diff 关键数字全部一致；主会话运行记录、独立子代理复核与 JSON / Markdown 产物归档在 `docs/model-verification/`。
+**模型接入验证**：见 [docs/模型验证记录.md](docs/模型验证记录.md)——已接入 2 家模型厂商：
+
+- **DeepSeek** `deepseek-flash`：在 DeepSeek Harness 中读取本 Skill 并驱动 RevGuard CLI 完成离线验证——坏料号样例 FAIL 116/117（退出码 2）、评审豁免样例 PASS 119/119（退出码 0）、diff 关键数字全部一致；主会话运行记录、独立子代理复核与 JSON / Markdown 产物归档在 `docs/model-verification/`；
+- **Qwen** `Qwen3-4B`（GGUF `Q4_K_M`）：在本机 llama.cpp b9637 Vulkan（RTX 4070 Laptop，`-ngl 99`）上运行，由 OpenAI 兼容的受限工具循环驱动模型按本 Skill 自主调用 `version` / `doctor` / 两个 `check` / `diff`（3 轮、5 次工具调用、50.5 秒），结果一致（FAIL 116/117 退出码 2；PASS 119/119 退出码 0；diff 数字一致）；环境、复现步骤、记录与产物见 `docs/model-verification/qwen3-4b-local/`。
 
 ## 8. 测试与复验
 
@@ -274,7 +277,7 @@ revguard/
 ├─ scripts/make_video.py     # 生成演示视频（真实命令输出 + 字幕 + 中文合成旁白）
 ├─ scripts/requirements-video.txt  # 仅生成视频用到的第三方库
 ├─ docs/                     # 合同参考、目标验收表、模型验证记录、演示视频脚本与成片 revguard-demo.mp4
-│  └─ model-verification/    # 模型验证产物（运行记录、check.json、report.md、子代理复核）
+│  └─ model-verification/    # 模型验证产物（DeepSeek 记录 + qwen3-4b-local/ 本地 Qwen 验证）
 └─ skills/revguard/SKILL.md  # Agent Skill
 ```
 

@@ -1,0 +1,418 @@
+# Qwen local verification transcript — started 2026-12-25T20:51:03
+# server=http://127.0.0.1:8080 repo=E:\DeepSeekHarnessData\workspace\revguard skill_chars=11903
+
+===== turn 1 (finish_reason=tool_calls) =====
+[tool:run_command] python -m revguard version
+[exit=0]
+--- stdout ---
+revguard 0.1.0
+[tool:run_command] python -m revguard doctor
+[exit=0]
+--- stdout ---
+{
+ "cli": "D:\\lceda-pro\\lceda-pro.exe",
+ "version": "JLCEDA Pro 4.1.140.8cc86230",
+ "sessions": [
+  {
+   "sessionId": "c1767e88-c0bf-49ba-b8a0-fae6250a3e93",
+   "headless": false,
+   "origin": "user",
+   "path": null,
+   "status": "alive",
+   "title": "JLCEDA Pro"
+  },
+  {
+   "sessionId": "90925778-8b54-49f7-90ab-d11764f63b9a",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:/DeepSeekHarnessData/workspace/.tmp/eda/proj/sample.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "d2debfcc-d9f8-4055-b215-983741552886",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:/DeepSeekHarnessData/workspace/.tmp/eda/proj/quick.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "bbd6bda1-cee6-465c-ae3f-d11bfabb1d01",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:/DeepSeekHarnessData/workspace/.tmp/eda/proj/car.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "142a2838-a76f-404e-9f0c-bcbe95bd4fd0",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-2sjjpkyi\\quickstart.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "9fe56433-f1ab-4861-a344-26f292208779",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-w9pol5x5\\quickstart.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "b2119da7-f08c-4bd9-b917-26aaa7f88ab0",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-dbg-0h5_cpj0\\quickstart.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "fca27de7-f28d-452f-afc1-09576ad7dd83",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-1w2c0fdt\\quickstart.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "6e98cd89-9adb-4e52-95cd-109d2880ab36",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-73hm7975\\quickstart.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "f2f4e26a-5cba-422d-873b-2ab34b262764",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:\\DeepSeekHarnessData\\workspace\\revguard\\examples\\demo\\quick-fixed.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "d571006a-e98f-4e00-bb14-cb9ae3460cf5",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:\\DeepSeekHarnessData\\workspace\\revguard\\examples\\demo\\quick-fixed-1798129198.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "cdbf01c5-2003-408c-9911-c053a4e92135",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:\\DeepSeekHarnessData\\workspace\\revguard\\examples\\demo\\quick-fixed-1798129207.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "e40f1934-e2d6-4e4f-9e83-bcde87f3fb06",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-93roatuo\\quick-fixed-1798129207.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "e1640f79-4c7c-4fb4-9642-2745e341a975",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:\\DeepSeekHarnessData\\workspace\\revguard\\examples\\demo\\quick-bad-supplier.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "3c0eda3e-a8b2-4dd2-99e6-4ae84ea3d72b",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-0t2yc2l_\\quick-bad-supplier.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "9dbe9205-f155-4b2e-8804-2688c81304cb",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-e10sz0rd\\quick-bad-supplier.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "66040907-dbc6-4fe9-b465-84f86f9249c3",
+   "headless": true,
+   "origin": "cli",
+   "path": "E:\\DeepSeekHarnessData\\workspace\\revguard\\examples\\demo\\quick-bad-rename.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "f9659094-9f17-4767-97c4-d17158ce8674",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-bggf512z\\quick-bad-rename.eprj2",
+   "status": "closed",
+   "title": null
+  },
+  {
+   "sessionId": "0475f20a-d8ba-4ead-87be-d4af0f94cf59",
+   "headless": true,
+   "origin": "cli",
+   "path": "C:\\Users\\hyxHh\\AppData\\Local\\Temp\\revguard-61s78x1b\\quickstart.eprj2",
+   "status": "closed",
+   "title": null
+  }
+ ],
+ "ok": true
+}
+
+===== turn 2 (finish_reason=tool_calls) =====
+[tool:run_command] python -m revguard check --baseline examples/demo/quick-baseline.json --candidate examples/demo/quick-bad-supplier.snapshot.json --contract examples/demo/quickstart-minimal.json --report E:\\DeepSeekHarnessData\\workspace\\qwen-run\\artifacts\\bad-supplier.report.md --json-out E:\\DeepSeekHarnessData\\workspace\\qwen-run\\artifacts\\bad-supplier.check.json
+[exit=2]
+--- stdout ---
+# RevGuard 改板验证报告
+
+- 结论：❌ **FAIL**（拦截：候选板存在未授权改动或回归）
+- 合同：`quickstart-minimal` — 默认最小改板合同：保留全部网络/器件/封装/BOM，不新增 DRC 与原理图错误
+- 基线：quickstart（快照 2026-12-25T00:17:39+08:00，33 器件 / 16 网络）
+- 候选：quick-bad-supplier（快照 2026-12-25T00:22:58+08:00，33 器件 / 16 网络）
+- 检查项：117 项，通过 116，未通过 1
+
+## 一、未通过项
+
+| 检查项 | 说明 |
+|---|---|
+| 保留料号 R1 | 器件 R1 料号被改：期望 C176465，实际 C9999999 |
+
+## 二、通过项
+
+- ✔ 网络 $1N10436：基线 5 引脚 保持不变
+- ✔ 网络 $1N10660：基线 3 引脚 保持不变
+- ✔ 网络 $1N13327：基线 2 引脚 保持不变
+- ✔ 网络 $1N13796：基线 3 引脚 保持不变
+- ✔ 网络 $1N14821：基线 5 引脚 保持不变
+- ✔ 网络 $1N15445：基线 4 引脚 保持不变
+- ✔ 网络 $1N15475：基线 3 引脚 保持不变
+- ✔ 网络 $1N15740：基线 3 引脚 保持不变
+- ✔ 网络 $1N22192：基线 5 引脚 保持不变
+- ✔ 网络 $1N6954：基线 2 引脚 保持不变
+- ✔ 网络 $1N9962：基线 2 引脚 保持不变
+- ✔ 网络 GND：基线 20 引脚 保持不变
+- ✔ 网络 VCC：基线 7 引脚 保持不变
+- ✔ 网络 VCC_IN：基线 6 引脚 保持不变
+- ✔ 网络 VO1：基线 5 引脚 保持不变
+- ✔ 网络 VO2：基线 4 引脚 保持不变
+- ✔ 器件 C1 存在（CD1H473KC9BER1E000）
+- ✔ 器件 C2 存在（CT4-0805B103K500F1）
+- ✔ 器件 C3 存在（DCS104M26Y5UF6FJ5A0）
+- ✔ 器件 C4 存在（DCS104M26Y5UF6FJ5A0）
+- ✔ 器件 C5 存在（RF063M101LO8*16TA-1A1E）
+- ✔ 器件 C6 存在（LW100M2501017PV4）
+- ✔ 器件 C7 存在（DCS104M26Y5UF6FJ5A0）
+- ✔ 器件 C8 存在（LW100M2501017PV4）
+- ✔ 器件 D1 存在（1N4148TR）
+- ✔ 器件 D2 存在（1N4148TR）
+- ✔ 器件 D3 存在（1N4148TR）
+- ✔ 器件 DC1 存在（DC005-T20）
+- ✔ 器件 LED1 存在（204-10SDRD/S530-A3-L）
+- ✔ 器件 P1 存在（2.54-1*2P母）
+- ✔ 器件 P2 存在（2.54-1*2P母）
+- ✔ 器件 P3 存在（2.54-1*2P母）
+- ✔ 器件 P4 存在（2.54-1*2P母）
+- ✔ 器件 P5 存在（2.54-1*2P母）
+- ✔ 器件 P6 存在（2.54-1*2P母）
+- ✔ 器件 R1 存在（MFR-25JT-52-1K）
+- ✔ 器件 R10 存在（3296W-1-101LF）
+- ✔ 器件 R11 存在（MF1/4W-8.2KΩ±1%T52_1）
+- ✔ 器件 R2 存在（MFR0W4F2002A50）
+- ✔ 器件 R3 存在（MFR0W4F1003A50）
+- ✔ 器件 R4 存在（MFR-25FTE52-47K）
+- ✔ 器件 R5 存在（3296W-1-103）
+- ✔ 器件 R6 存在（MFR-25FTE52-47K）
+- ✔ 器件 R7 存在（MF1/4W ±1% 16K STB5）
+- ✔ 器件 R8 存在（3296W-1-103）
+- ✔ 器件 R9 存在（MFR-25JT-52-1K）
+- ✔ 器件 U1 存在（DB301V-5.0-2P-BU-P）
+- ✔ 器件 U3 存在（TL072CP）
+- ✔ 器件 U4 存在（NE555DR）
+- ✔ 器件 C1 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C2 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C3 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C4 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C5 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD
+- ✔ 器件 C6 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD
+- ✔ 器件 C7 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C8 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD
+- ✔ 器件 D1 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD
+- ✔ 器件 D2 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD
+- ✔ 器件 D3 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD
+- …其余 56 项通过（详见 JSON 结果）
+
+## 三、改动差异（原理图网表）
+
+- 属性变化器件：
+  - `R1`：supplierPart: C176465 → C9999999
+
+## 四、PCB 与原理图网表一致性
+
+- 基线：不一致；候选：不一致（2 处引脚级差异）
+  - `D2.1`：原理图 `$1N10660` / PCB `$1N23204`
+  - `R5.1`：原理图 `$1N10660` / PCB `$1N23204`
+
+## 五、DRC 对比
+
+- PCB DRC：failed/1 → failed/1；新增 0 条，修复 0 条
+- 原理图 DRC：error 0 → 0，warn 1 → 1；新增 1 条，消失 1 条
+  - 新增：[warn/ATTRMATCHCODE] 涉及 C1($1I8053), C2($1I8169), C5($1I8531), C6($1I12918), C8($1I17050), LED1($1I5968)
+
+---
+*本报告由 RevGuard 改板守门员生成；判定只基于快照对比与合同，不替代人工电气评审与实测。*
+[tool:run_command] python -m revguard check --baseline examples/demo/quick-baseline.json --candidate examples/demo/quick-fixed.snapshot.json --contract examples/demo/quickstart-import-accepted.json --report E:\\DeepSeekHarnessData\\workspace\\qwen-run\\artifacts\\accepted.report.md --json-out E:\\DeepSeekHarnessData\\workspace\\qwen-run\\artifacts\\accepted.check.json
+[exit=0]
+--- stdout ---
+# RevGuard 改板验证报告
+
+- 结论：✅ **PASS**（允许提交 / 允许应用）
+- 合同：`quickstart-import-accepted` — 快速入门工程：导入原理图变更（评审豁免档）
+- 基线：quickstart（快照 2026-12-25T00:17:39+08:00，33 器件 / 16 网络）
+- 候选：quick-fixed-1798129207（快照 2026-12-25T00:20:59+08:00，33 器件 / 16 网络）
+- 检查项：119 项，通过 119，未通过 0
+
+## 一、未通过项
+
+无。
+
+## 二、通过项
+
+- ✔ 网络 $1N10436：基线 5 引脚 保持不变
+- ✔ 网络 $1N10660：基线 3 引脚 保持不变
+- ✔ 网络 $1N13327：基线 2 引脚 保持不变
+- ✔ 网络 $1N13796：基线 3 引脚 保持不变
+- ✔ 网络 $1N14821：基线 5 引脚 保持不变
+- ✔ 网络 $1N15445：基线 4 引脚 保持不变
+- ✔ 网络 $1N15475：基线 3 引脚 保持不变
+- ✔ 网络 $1N15740：基线 3 引脚 保持不变
+- ✔ 网络 $1N22192：基线 5 引脚 保持不变
+- ✔ 网络 $1N6954：基线 2 引脚 保持不变
+- ✔ 网络 $1N9962：基线 2 引脚 保持不变
+- ✔ 网络 GND：基线 20 引脚 保持不变
+- ✔ 网络 VCC：基线 7 引脚 保持不变
+- ✔ 网络 VCC_IN：基线 6 引脚 保持不变
+- ✔ 网络 VO1：基线 5 引脚 保持不变
+- ✔ 网络 VO2：基线 4 引脚 保持不变
+- ✔ 器件 C1 存在（CD1H473KC9BER1E000）
+- ✔ 器件 C2 存在（CT4-0805B103K500F1）
+- ✔ 器件 C3 存在（DCS104M26Y5UF6FJ5A0）
+- ✔ 器件 C4 存在（DCS104M26Y5UF6FJ5A0）
+- ✔ 器件 C5 存在（RF063M101LO8*16TA-1A1E）
+- ✔ 器件 C6 存在（LW100M2501017PV4）
+- ✔ 器件 C7 存在（DCS104M26Y5UF6FJ5A0）
+- ✔ 器件 C8 存在（LW100M2501017PV4）
+- ✔ 器件 D1 存在（1N4148TR）
+- ✔ 器件 D2 存在（1N4148TR）
+- ✔ 器件 D3 存在（1N4148TR）
+- ✔ 器件 DC1 存在（DC005-T20）
+- ✔ 器件 LED1 存在（204-10SDRD/S530-A3-L）
+- ✔ 器件 P1 存在（2.54-1*2P母）
+- ✔ 器件 P2 存在（2.54-1*2P母）
+- ✔ 器件 P3 存在（2.54-1*2P母）
+- ✔ 器件 P4 存在（2.54-1*2P母）
+- ✔ 器件 P5 存在（2.54-1*2P母）
+- ✔ 器件 P6 存在（2.54-1*2P母）
+- ✔ 器件 R1 存在（MFR-25JT-52-1K）
+- ✔ 器件 R10 存在（3296W-1-101LF）
+- ✔ 器件 R11 存在（MF1/4W-8.2KΩ±1%T52_1）
+- ✔ 器件 R2 存在（MFR0W4F2002A50）
+- ✔ 器件 R3 存在（MFR0W4F1003A50）
+- ✔ 器件 R4 存在（MFR-25FTE52-47K）
+- ✔ 器件 R5 存在（3296W-1-103）
+- ✔ 器件 R6 存在（MFR-25FTE52-47K）
+- ✔ 器件 R7 存在（MF1/4W ±1% 16K STB5）
+- ✔ 器件 R8 存在（3296W-1-103）
+- ✔ 器件 R9 存在（MFR-25JT-52-1K）
+- ✔ 器件 U1 存在（DB301V-5.0-2P-BU-P）
+- ✔ 器件 U3 存在（TL072CP）
+- ✔ 器件 U4 存在（NE555DR）
+- ✔ 器件 C1 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C2 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C3 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C4 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C5 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD
+- ✔ 器件 C6 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD
+- ✔ 器件 C7 封装保持 CAP-TH_L6.5-W3.0-P5.00-D0.6
+- ✔ 器件 C8 封装保持 CAP-TH_BD5.0-P2.00-D0.5-FD
+- ✔ 器件 D1 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD
+- ✔ 器件 D2 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD
+- ✔ 器件 D3 封装保持 DO-35_BD2.0-L4.2-P8.20-D0.5-RD
+- …其余 59 项通过（详见 JSON 结果）
+
+## 三、改动差异（原理图网表）
+
+无任何网表 / 器件改动（候选与基线一致或仅物理层变化）。
+
+## 四、PCB 与原理图网表一致性
+
+- 基线：不一致；候选：一致
+
+## 五、DRC 对比
+
+- PCB DRC：failed/1 → failed/11；新增 9 条，修复 1 条
+  - 新增：[safeClearance/Safe Spacing] safeClearance
+  - 新增：[safeClearance/Safe Spacing] safeClearance
+  - 新增：[safeClearance/Safe Spacing] safeClearance
+  - 新增：[safeClearance/Safe Spacing] safeClearance
+  - 新增：[safeClearance/Safe Spacing] safeClearance
+  - 新增：[Common/No Connection] Common
+  - 新增：[Common/No Connection] Common
+  - 新增：[Common/No Connection] Common
+  - 修复：[Import Changes/Netlist Error] PCB and schematic netlist does not match. You can click on the rule name "Import Changes" to view the difference.
+- 原理图 DRC：error 0 → 0，warn 1 → 1；新增 0 条，消失 0 条
+
+---
+*本报告由 RevGuard 改板守门员生成；判定只基于快照对比与合同，不替代人工电气评审与实测。*
+[tool:run_command] python -m revguard diff --baseline examples/demo/quick-baseline.json --candidate examples/demo/quick-fixed.snapshot.json --json-out E:\\DeepSeekHarnessData\\workspace\\qwen-run\\artifacts\\diff.json
+[exit=0]
+--- stdout ---
+== 原理图网表差异 ==
+（无）
+== 器件差异 ==
+（无）
+== DRC ==
+PCB: failed/1 → failed/11 (新增 9，修复 1)
+原理图: error 0 → 0, warn 1 → 1 (新增 0，消失 0)
+PCB-原理图一致性: 不一致 → 一致
+
+===== turn 3 (finish_reason=stop) =====
+[assistant] # RevGuard 改板验证总结
+
+## 信息概览
+- **版本**: revguard 0.1.0
+- **医生检查**: 成功，`lceda-pro` CLI 路径: `D:\lceda-pro\lceda-pro.exe`，版本: `JLCEDA Pro 4.1.140.8cc86230`
+- **三个样例结论**:
+  1. **样例一（坏料号）**: **FAIL**（退出码 2），唯一未通过项为「保留料号 R1」（期望 C176465，实际 C9999999）
+  2. **样例二（评审豁免候选）**: **PASS**（退出码 0），全部 119 项通过
+  3. **样例三（diff）**: **PASS**（退出码 0），PCB DRC 从 1 条失败到 11 条（新增 9，修复 1），原理图 DRC 保持 1 条警告，PCB-原理图一致性从不一致到一致
+
+## 关键数字
+- **样例一**:
+  - 通过: 116
+  - 未通过: 1
+  - 退出码: 2
+- **样例二**:
+  - 通过: 119
+  - 未通过: 0
+  - 退出码: 0
+- **样例三**:
+  - PCB DRC: 1 → 11（新增 9，修复 1）
+  - 原理图 DRC: 0 → 0，1 → 1（新增 0，消失 0）
+  - 一致性: 不一致 → 一致
+
+## 是否与预期一致
+- **样例一**: **一致**（FAIL，退出码 2，未通过项为料号 R1）
+- **样例二**: **一致**（PASS，退出码 0，全部通过）
+- **样例三**: **一致**（PASS，退出码 0，DRC 与一致性符合预期）
+
+# finished: turns, tool_calls=5, elapsed=50.5s
