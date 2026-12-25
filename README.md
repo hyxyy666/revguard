@@ -239,7 +239,7 @@ python -X utf8 -m unittest tests.test_e2e_eda -v
 
 ### 演示视频
 
-在线观看：[B 站 · RevGuard 改板守门员（BV1p6Suz6Efn）](https://www.bilibili.com/video/BV1p6Suz6Efn)（2026-12-25 投稿，稿件审核中，通过后即可公开播放）。
+在线观看：[B 站 · RevGuard 改板守门员（BV1p6Suz6Efn）](https://www.bilibili.com/video/BV1p6Suz6Efn)（2026-12-25 投稿，已通过审核，可公开观看）。
 
 仓库自带演示成片 [docs/revguard-demo.mp4](docs/revguard-demo.mp4)（96 秒，1920×1080，30fps，H.264 + AAC，中文合成语音旁白 + 屏幕字幕），17 个分镜全部取自本仓库真实命令输出（六个离线演示案例 + 单元测试），离线可复现。成片由 `scripts/make_video.py` 生成：画面中的终端命令每次都会在仓库根目录实际执行，旁白用 edge-tts 合成（首次需联网，之后走缓存）。
 
