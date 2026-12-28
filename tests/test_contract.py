@@ -6,7 +6,7 @@ import unittest
 
 from tests.helpers import demo, load, mini_snapshot
 
-from revguard.contract import CONTRACT_SCHEMA, load_contract, make_contract, validate_contract
+from revguard.contract import CONTRACT_SCHEMA, DEFAULT_GATES, load_contract, make_contract, validate_contract
 
 
 class MakeContractTests(unittest.TestCase):
@@ -81,6 +81,80 @@ class ValidateContractTests(unittest.TestCase):
     def test_rejects_bad_net_spec(self):
         with self.assertRaises(ValueError):
             validate_contract({"schema": CONTRACT_SCHEMA, "preserve": {"nets": {"VCC": 5}}})
+
+    def test_rejects_non_string_top_level_fields(self):
+        for field, bad in (("id", 1), ("title", []), ("description", {}),
+                           ("version", 0), ("version", "1"), ("version", True),
+                           ("baseline", []), ("baseline", {"capturedAt": 5}),
+                           ("baseline", {"project": 5})):
+            with self.subTest(field=field, bad=bad):
+                with self.assertRaises(ValueError):
+                    validate_contract({"schema": CONTRACT_SCHEMA, field: bad})
+
+    def test_rejects_bad_preserve_types(self):
+        cases = [
+            {"preserve": []},
+            {"preserve": {"nets": []}},
+            {"preserve": {"nets": {"VCC": ["R1.1", 5]}}},
+            {"preserve": {"nets": {"VCC": {"pins": "R1.1"}}}},
+            {"preserve": {"nets": {"VCC": {"allowAdd": "yes"}}}},
+            {"preserve": {"nets": {"VCC": {"allowRemove": 1}}}},
+            {"preserve": {"components": "R1"}},
+            {"preserve": {"components": ["R1", 2]}},
+            {"preserve": {"footprints": {"R1": 5}}},
+            {"preserve": {"bomParts": []}},
+        ]
+        for body in cases:
+            with self.subTest(body=body):
+                with self.assertRaises(ValueError):
+                    validate_contract({"schema": CONTRACT_SCHEMA, **body})
+
+    def test_rejects_bad_intent_types(self):
+        cases = [
+            {"intent": []},
+            {"intent": {"nets": []}},
+            {"intent": {"nets": {"VCC": ["R1.1"]}}},
+            {"intent": {"nets": {"VCC": {"requirePins": "R1.1"}}}},
+            {"intent": {"nets": {"VCC": {"forbidPins": ["R1.1", 3]}}}},
+            {"intent": {"componentsPresent": "R1"}},
+            {"intent": {"componentsAbsent": [1]}},
+        ]
+        for body in cases:
+            with self.subTest(body=body):
+                with self.assertRaises(ValueError):
+                    validate_contract({"schema": CONTRACT_SCHEMA, **body})
+
+    def test_rejects_bad_gates(self):
+        cases = [
+            {"gates": []},
+            {"gates": {"unknownGate": 1}},
+            {"gates": {"pcbSchematicNetlistMatch": "true"}},
+            {"gates": {"pcbSchematicNetlistMatch": 1}},
+            {"gates": {"maxNewPcbViolations": "0"}},
+            {"gates": {"maxPcbDrcViolations": True}},
+            {"gates": {"maxPcbDrcViolations": -1}},
+            {"gates": {"maxNewSchematicErrors": 1.5}},
+            {"gates": {"maxNewSchematicWarnings": -2}},
+            {"gates": {"allowedPcbRules": "safeClearance"}},
+            {"gates": {"allowedSchematicRules": ["ok", 1]}},
+        ]
+        for body in cases:
+            with self.subTest(body=body):
+                with self.assertRaises(ValueError):
+                    validate_contract({"schema": CONTRACT_SCHEMA, **body})
+
+    def test_accepts_valid_full_contract(self):
+        contract = make_contract(mini_snapshot(), contract_id="cid", title="t", description="d")
+        out = validate_contract(contract)
+        self.assertEqual(out, contract)
+        self.assertEqual(out["gates"]["allowedPcbRules"], [])
+
+    def test_defaults_are_not_shared_between_contracts(self):
+        a = validate_contract({"schema": CONTRACT_SCHEMA})
+        b = validate_contract({"schema": CONTRACT_SCHEMA})
+        a["gates"]["allowedPcbRules"].append("safeClearance")
+        self.assertEqual(b["gates"]["allowedPcbRules"], [])
+        self.assertEqual(DEFAULT_GATES["allowedPcbRules"], [])
 
     def test_load_contracts_shipped_with_demo(self):
         minimal = load_contract(demo("quickstart-minimal.json"))

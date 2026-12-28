@@ -226,7 +226,7 @@ python -m revguard diff --baseline baseline.json --candidate candidate.json
 ## 8. 测试与复验
 
 ```powershell
-# 离线单元测试（无需 EDA）：77 项，通过 76、真实 EDA 测试 1 项默认跳过
+# 离线单元测试（无需 EDA）：84 项，通过 83、真实 EDA 测试 1 项默认跳过
 $env:PYTHONIOENCODING = 'utf-8'
 python -X utf8 -m unittest discover -s tests
 
@@ -285,6 +285,7 @@ revguard/
 
 - RevGuard **只做验证与报告**，不改板、不做电路设计；快照来自 lceda-pro 的编辑器数据与 DRC 结果。
 - 合同只能保证「合同里写下的约束被满足」，**不替代人工电气评审与实测**；豁免规则必须由评审人显式确认后写入合同。
+- 合同在加载时做严格类型校验：未知 gate 键、非布尔开关、负数/非整数阈值、非法 `preserve`/`intent` 结构会以 `ValueError` 报出（CLI 退出码 1，错误信息带字段路径），不会静默生效。
 - 实测环境为 Windows + 嘉立创EDA专业版 `4.1.140.8cc86230` + `.eprj2` 工程；`.eprj3` 未实测（路径解析已兼容 `.eprj3` 后缀）。
 - 一次真实快照约 30–120 秒（无界面打开工程 + 执行提取脚本）；工具内默认超时 240 秒，可用 `--timeout` 或 MCP 的 `timeout` 参数调整。
 - 快照与 check JSON 以 UTF-8 写出；在旧版 Windows 终端中请设置 `PYTHONIOENCODING=utf-8` 后用 `python -X utf8` 运行。

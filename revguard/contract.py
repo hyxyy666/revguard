@@ -91,34 +91,132 @@ def make_contract(snapshot, *, title="", contract_id=None, description="",
     }
 
 
+def _fail(path, expected, value):
+    shown = repr(value)
+    if len(shown) > 80:
+        shown = shown[:77] + "..."
+    raise ValueError(f"{path} 应为 {expected}，实际为 {shown}")
+
+
+def _check_str(value, path):
+    if not isinstance(value, str):
+        _fail(path, "字符串", value)
+
+
+def _check_str_list(value, path):
+    if not isinstance(value, list) or any(not isinstance(item, str) for item in value):
+        _fail(path, "字符串数组", value)
+
+
+def _check_bool(value, path, *, allow_none=False):
+    if value is None and allow_none:
+        return
+    if not isinstance(value, bool):
+        _fail(path, "布尔值 true/false" + (" 或 null" if allow_none else ""), value)
+
+
+def _check_non_negative_int(value, path, *, allow_none=False):
+    if value is None and allow_none:
+        return
+    if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+        _fail(path, "非负整数" + (" 或 null" if allow_none else ""), value)
+
+
 def validate_contract(contract):
-    """Raise ValueError on obviously malformed contracts; return normalized copy."""
+    """Raise ValueError on malformed contracts; return a normalized copy.
+
+    Validation happens when loading (CLI / MCP / evaluate), so a hand-edited
+    contract with a wrong gate threshold fails fast with a path-specific
+    message instead of blowing up mid-evaluation or silently changing meaning.
+    """
     if not isinstance(contract, dict):
         raise ValueError("contract 必须是 JSON 对象")
     if contract.get("schema") != CONTRACT_SCHEMA:
         raise ValueError(f"contract.schema 应为 {CONTRACT_SCHEMA!r}，实际为 {contract.get('schema')!r}")
     out = copy.deepcopy(contract)
+
+    for key in ("id", "title", "description"):
+        if key in out:
+            _check_str(out[key], key)
+    if "version" in out:
+        if isinstance(out["version"], bool) or not isinstance(out["version"], int) or out["version"] < 1:
+            _fail("version", "正整数", out["version"])
+    if "baseline" in out:
+        baseline = out["baseline"]
+        if not isinstance(baseline, dict):
+            _fail("baseline", "JSON 对象", baseline)
+        for key in ("capturedAt", "project"):
+            if key in baseline and baseline[key] is not None and not isinstance(baseline[key], str):
+                _fail(f"baseline.{key}", "字符串或 null", baseline[key])
+
     out.setdefault("id", "contract")
     out.setdefault("title", "")
-    out.setdefault("preserve", {})
-    out["preserve"].setdefault("nets", {})
-    out["preserve"].setdefault("components", [])
-    out["preserve"].setdefault("footprints", {})
-    out["preserve"].setdefault("bomParts", {})
-    out.setdefault("intent", {})
-    out["intent"].setdefault("nets", {})
-    out["intent"].setdefault("componentsPresent", [])
-    out["intent"].setdefault("componentsAbsent", [])
-    out.setdefault("gates", {})
-    for key, val in DEFAULT_GATES.items():
-        out["gates"].setdefault(key, val)
-    for name, spec in out["preserve"]["nets"].items():
+    out.setdefault("description", "")
+    preserve = out.setdefault("preserve", {})
+    if not isinstance(preserve, dict):
+        _fail("preserve", "JSON 对象", preserve)
+    preserve.setdefault("nets", {})
+    preserve.setdefault("components", [])
+    preserve.setdefault("footprints", {})
+    preserve.setdefault("bomParts", {})
+    if not isinstance(preserve["nets"], dict):
+        _fail("preserve.nets", "JSON 对象", preserve["nets"])
+    for name, spec in preserve["nets"].items():
+        if not isinstance(name, str):
+            _fail("preserve.nets 的网络名", "字符串", name)
         if isinstance(spec, list):
-            out["preserve"]["nets"][name] = {"pins": list(spec)}
+            _check_str_list(spec, f"preserve.nets[{name!r}].pins")
+            spec = {"pins": list(spec)}
+            preserve["nets"][name] = spec
         elif not isinstance(spec, dict):
-            raise ValueError(f"preserve.nets[{name!r}] 应为对象或引脚数组")
-        out["preserve"]["nets"][name].setdefault("allowAdd", False)
-        out["preserve"]["nets"][name].setdefault("allowRemove", False)
+            _fail(f"preserve.nets[{name!r}]", "对象或引脚数组", spec)
+        if spec.get("pins") is not None:
+            _check_str_list(spec["pins"], f"preserve.nets[{name!r}].pins")
+        for flag in ("allowAdd", "allowRemove"):
+            if flag in spec:
+                _check_bool(spec[flag], f"preserve.nets[{name!r}].{flag}")
+            else:
+                spec[flag] = False
+    _check_str_list(preserve["components"], "preserve.components")
+    for key in ("footprints", "bomParts"):
+        mapping = preserve[key]
+        if not isinstance(mapping, dict) or any(
+                not isinstance(k, str) or not isinstance(v, str) for k, v in mapping.items()):
+            _fail(f"preserve.{key}", "字符串→字符串的对象", mapping)
+
+    intent = out.setdefault("intent", {})
+    if not isinstance(intent, dict):
+        _fail("intent", "JSON 对象", intent)
+    intent.setdefault("nets", {})
+    intent.setdefault("componentsPresent", [])
+    intent.setdefault("componentsAbsent", [])
+    if not isinstance(intent["nets"], dict):
+        _fail("intent.nets", "JSON 对象", intent["nets"])
+    for name, spec in intent["nets"].items():
+        if not isinstance(name, str):
+            _fail("intent.nets 的网络名", "字符串", name)
+        if not isinstance(spec, dict):
+            _fail(f"intent.nets[{name!r}]", "JSON 对象", spec)
+        for key in ("requirePins", "forbidPins"):
+            if spec.get(key) is not None:
+                _check_str_list(spec[key], f"intent.nets[{name!r}].{key}")
+    _check_str_list(intent["componentsPresent"], "intent.componentsPresent")
+    _check_str_list(intent["componentsAbsent"], "intent.componentsAbsent")
+
+    gates = out.setdefault("gates", {})
+    if not isinstance(gates, dict):
+        _fail("gates", "JSON 对象", gates)
+    unknown = sorted(set(gates) - set(DEFAULT_GATES))
+    if unknown:
+        raise ValueError("gates 含未知键: " + ", ".join(map(str, unknown)))
+    for key, val in DEFAULT_GATES.items():
+        if key not in gates:
+            gates[key] = copy.deepcopy(val)
+    _check_bool(gates["pcbSchematicNetlistMatch"], "gates.pcbSchematicNetlistMatch", allow_none=True)
+    for key in ("maxPcbDrcViolations", "maxNewPcbViolations", "maxNewSchematicErrors", "maxNewSchematicWarnings"):
+        _check_non_negative_int(gates[key], f"gates.{key}", allow_none=True)
+    _check_str_list(gates["allowedPcbRules"], "gates.allowedPcbRules")
+    _check_str_list(gates["allowedSchematicRules"], "gates.allowedSchematicRules")
     return out
 
 

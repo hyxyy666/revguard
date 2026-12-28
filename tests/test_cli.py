@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 import subprocess
 import sys
@@ -82,6 +83,21 @@ class CliCheckTests(unittest.TestCase):
         proc = run_cli("check", "--baseline", "nope.json", "--candidate", "nope.json")
         self.assertEqual(proc.returncode, 1)
         self.assertIn("文件不存在", proc.stderr)
+
+    def test_invalid_contract_exit_one_with_clear_message(self):
+        with tempfile.TemporaryDirectory() as td:
+            bad = Path(td) / "bad-contract.json"
+            bad.write_text(json.dumps({
+                "schema": "revguard.contract/1",
+                "gates": {"maxNewPcbViolations": "0"},
+            }), encoding="utf-8")
+            proc = run_cli("check",
+                           "--baseline", str(demo("quick-baseline.json")),
+                           "--candidate", str(demo("quick-baseline.json")),
+                           "--contract", str(bad), "--quiet")
+            self.assertEqual(proc.returncode, 1)
+            self.assertIn("输入错误", proc.stderr)
+            self.assertIn("gates.maxNewPcbViolations", proc.stderr)
 
 
 class CliInitContractTests(unittest.TestCase):

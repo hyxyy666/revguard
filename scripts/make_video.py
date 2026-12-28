@@ -500,7 +500,7 @@ def build_beats() -> list[dict]:
     beats.append(dict(
         kind="term",
         stages=[dict(cmd="python -X utf8 -m unittest discover -s tests -t .", out=test_lines)],
-        text="77 项测试，76 过，1 项真机测试默认跳过。",
+        text="84 项测试，83 过，1 项真机测试默认跳过。",
     ))
 
     beats.append(dict(
@@ -603,7 +603,7 @@ def draw_outro(d: ImageDraw.ImageDraw):
     d.text((W / 2, 236), "RevGuard 改板守门员", font=font_sans_b(92), fill=TEAL, anchor="mm")
     d.text((W / 2, 356), "让每一次 AI 改板都有据可查", font=font_sans(42), fill=TEXT, anchor="mm")
     d.rounded_rectangle((W / 2 - 90, 424, W / 2 + 90, 430), radius=3, fill=CYAN)
-    pills = ["开源 MIT", "纯标准库 · 离线可复现", "77 项测试"]
+    pills = ["开源 MIT", "纯标准库 · 离线可复现", "84 项测试"]
     pf = font_sans_b(27)
     widths = [pf.getlength(p) + 52 for p in pills]
     total = sum(widths) + 24 * (len(pills) - 1)

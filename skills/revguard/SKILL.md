@@ -176,7 +176,7 @@ PASS 后向用户汇报证据：结论、`passed/total`、合同 id 与标题、
 
 ```powershell
 $env:PYTHONIOENCODING = 'utf-8'
-python -m unittest discover -s tests        # 77 项测试 OK（skipped=1：真实 EDA 端到端测试默认跳过）
+python -m unittest discover -s tests        # 84 项测试 OK（skipped=1：真实 EDA 端到端测试默认跳过）
 python scripts/build_demo.py                 # 重建 examples/demo 下的 6 个案例结果
 ```
 
